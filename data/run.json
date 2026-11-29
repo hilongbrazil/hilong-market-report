@@ -1,7 +1,7 @@
 {
-  "run_at": "2026-11-29T06:22:00-03:00",
-  "searches": 55,
-  "new_items": 4,
+  "run_at": "2026-11-29T12:30:00-03:00",
+  "searches": 16,
+  "new_items": 0,
   "schedule": {
     "type": "times",
     "times": [
@@ -11,6 +11,10 @@
     ]
   },
   "terms": [
+    "Click Petróleo e Gás",
+    "eixos",
+    "PetroNotícias",
+    "Agência Petrobras",
     "Carmo Energy",
     "PetroReconcavo",
     "Brava Energia",
@@ -29,298 +33,86 @@
     "TotalEnergies",
     "Transpetro",
     "ANP",
-    "SLB",
-    "Baker Hughes",
-    "Weatherford",
-    "Tenaris",
-    "Confab",
-    "Expro",
-    "Apolo Tubulars",
-    "Jereh",
-    "Kerui",
-    "Inpasa",
-    "TAG",
-    "Click Petróleo e Gás",
-    "Onshore Nordeste",
-    "Argentina",
-    "Vaca Muerta",
-    "Colômbia",
-    "Venezuela",
-    "Guiana"
+    "Onshore Nordeste"
   ],
   "queries": [
     {
-      "q": "Site oficial: Carmo Energy",
+      "q": "Site oficial: Click Petróleo e Gás (categoria Petróleo e Gás) — página não abriu",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Site oficial: PetroReconcavo",
+      "q": "Site oficial: Click Petróleo e Gás (categoria Setor Offshore) — página não abriu",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Site oficial: Brava Energia",
+      "q": "Site oficial: eixos — sem itens novos desde a última rodada",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Site oficial: Origem Energia",
+      "q": "Site oficial: PetroNotícias — página não abriu",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Site oficial: Mandacaru Energia",
+      "q": "Site oficial: Agência Petrobras — página não abriu",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Site oficial: Seacrest Petróleo",
+      "q": "PetroReconcavo OR \"Brava Energia\" OR \"Origem Energia\" OR Eneva OR Alvopetro notícia novembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Site oficial: PetroVictory",
+      "q": "Carmo Energy OR Mandacaru Energia OR PetroVictory OR Seacrest OR Petroborn OR Vipetro onshore 28 novembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Site oficial: Alvopetro",
+      "q": "Petrobras notícia 28 novembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Site oficial: Petroborn",
+      "q": "Equinor OR PRIO OR TotalEnergies OR Perenco OR Transpetro Brasil 28 novembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Site oficial: Eneva",
+      "q": "ANP petróleo gás 28 novembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Site oficial: Petrobras",
+      "q": "site:clickpetroleoegas.com.br petróleo Petrobras novembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Site oficial: Equinor",
+      "q": "site:clickpetroleoegas.com.br offshore plataforma sonda",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Site oficial: Perenco",
+      "q": "petronoticias.com.br Petrobras contrato novembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Site oficial: PRIO",
+      "q": "eixos petróleo e gás onshore notícia 28 de novembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Site oficial: TotalEnergies",
+      "q": "Petrobras OR ANP OR PRIO \"29 de novembro de 2026\" OR \"28 de novembro de 2026\" petróleo",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Site oficial: Transpetro",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Site oficial: ANP",
-      "ch": "site",
-      "found": 1
-    },
-    {
-      "q": "Site oficial: SLB",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Site oficial: Baker Hughes",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Site oficial: Weatherford",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Site oficial: Tenaris",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Site oficial: Expro",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Site oficial: Jereh",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Site oficial: Kerui",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Site oficial: Inpasa",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Site oficial: Click Petróleo e Gás (categoria Petróleo e Gás)",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Site oficial: Click Petróleo e Gás (categoria Setor Offshore)",
-      "ch": "site",
-      "found": 3
-    },
-    {
-      "q": "Carmo Energy notícias",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "PetroReconcavo fato relevante comunicado ao mercado novembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Brava Energia fato relevante novembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Origem Energia notícia novembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Mandacaru Energia OR Seacrest Petróleo OR PetroVictory notícia",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Alvopetro news release November 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Petroborn OR Vipetro petróleo notícia",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Petroborn Óleo e Gás",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Eneva fato relevante comunicado novembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Petrobras notícia 28 de novembro de 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "PRIO fato relevante comunicado novembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Equinor Brasil OR Perenco Brasil OR TotalEnergies Brasil notícia novembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Transpetro notícia novembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "ANP notícias 28 novembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "SLB OR Baker Hughes OR Weatherford Brazil contract November 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Tenaris Confab OR Apolo Tubulars OR Expro Brazil news",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Jereh OR Kerui oilfield news November 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Inpasa OR TAG Transportadora Associada de Gás notícia novembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Petrobras YouTube OR Instagram anúncio novembro 2026",
-      "ch": "youtube",
-      "found": 0
-    },
-    {
-      "q": "onshore Sergipe Bahia Rio Grande do Norte sonda workover novembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "PetroNotícias contrato Petrobras sonda novembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "eixos petróleo gás 28 novembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "petróleo gás Brasil notícia 29 novembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "ANP Sudeste de Gato do Mato estudos aprovados",
-      "ch": "site",
-      "found": 1
-    },
-    {
-      "q": "Vaca Muerta YPF Vista noticias 28 noviembre 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "YPF Argentina LNG decisión final de inversión noviembre 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Ecopetrol OR Petroperú OR Petroecuador OR YPFB OR PDVSA noticias 28 noviembre 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Guyana Suriname oil news November 28 2026",
+      "q": "onshore Bahia Sergipe Rio Grande do Norte poços sonda workover novembro 2026",
       "ch": "site",
       "found": 0
     }
