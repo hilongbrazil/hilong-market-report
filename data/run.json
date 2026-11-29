@@ -1,6 +1,6 @@
 {
-  "run_at": "2026-11-28T12:25:00-03:00",
-  "searches": 11,
+  "run_at": "2026-11-28T22:20:00-03:00",
+  "searches": 12,
   "new_items": 0,
   "schedule": {
     "type": "times",
@@ -15,25 +15,21 @@
     "eixos",
     "PetroNotícias",
     "Agência Petrobras",
-    "Carmo Energy",
-    "PetroReconcavo",
-    "Brava Energia",
-    "Origem Energia",
-    "Mandacaru Energia",
-    "Seacrest Petróleo",
-    "PetroVictory",
-    "Alvopetro",
-    "Petroborn",
-    "Eneva",
-    "Vipetro",
-    "Petrobras",
-    "Equinor",
-    "Perenco",
-    "PRIO",
-    "TotalEnergies",
-    "Transpetro",
-    "ANP",
-    "Sondas"
+    "SLB",
+    "Baker Hughes",
+    "Weatherford",
+    "Tenaris",
+    "Confab",
+    "Expro",
+    "Apolo Tubulars",
+    "Jereh",
+    "Kerui",
+    "Inpasa",
+    "TAG",
+    "Argentina",
+    "Vaca Muerta",
+    "YPF",
+    "Vista"
   ],
   "queries": [
     {
@@ -47,7 +43,7 @@
       "found": 0
     },
     {
-      "q": "Site oficial: eixos — página não abriu",
+      "q": "Site oficial: eixos — sem itens novos desde a última rodada",
       "ch": "site",
       "found": 0
     },
@@ -62,32 +58,37 @@
       "found": 0
     },
     {
-      "q": "PetroReconcavo OR \"Brava Energia\" OR Eneva OR Alvopetro OR \"Origem Energia\" OR \"Carmo Energy\" notícia 27 novembro 2026",
+      "q": "SLB OR Baker Hughes OR Weatherford Brasil contrato novembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Petrobras OR PRIO OR Equinor OR TotalEnergies Brasil petróleo notícia 28 novembro 2026",
+      "q": "Tenaris Confab OR Apolo Tubulars OR Expro Brasil notícia",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "ANP petróleo gás novembro 2026 resolução leilão oferta permanente",
+      "q": "Jereh OR Kerui OR Inpasa OR TAG Transportadora Associada de Gás novembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "site:clickpetroleoegas.com.br Petrobras sonda poço novembro 2026",
+      "q": "Vaca Muerta YPF Vista petróleo noticias 28 noviembre 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "PetroNotícias contrato Petrobras sonda workover 28 novembro 2026",
+      "q": "site:clickpetroleoegas.com.br petróleo sonda contrato 28 novembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Mandacaru OR Seacrest OR PetroVictory OR Petroborn OR Vipetro OR Transpetro OR Perenco petróleo novembro 2026",
+      "q": "site:petronoticias.com.br contrato Petrobras novembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Agência Petrobras notícia 27 novembro 2026",
       "ch": "site",
       "found": 0
     }
