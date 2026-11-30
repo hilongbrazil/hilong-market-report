@@ -1,6 +1,6 @@
 {
-  "run_at": "2026-11-29T22:30:00-03:00",
-  "searches": 17,
+  "run_at": "2026-11-30T06:16:00-03:00",
+  "searches": 43,
   "new_items": 0,
   "schedule": {
     "type": "times",
@@ -11,10 +11,24 @@
     ]
   },
   "terms": [
-    "Click Petróleo e Gás",
-    "eixos",
-    "PetroNotícias",
-    "Agência Petrobras",
+    "Carmo Energy",
+    "PetroReconcavo",
+    "Brava Energia",
+    "Origem Energia",
+    "Mandacaru Energia",
+    "Seacrest Petróleo",
+    "PetroVictory",
+    "Alvopetro",
+    "Petroborn",
+    "Eneva",
+    "Vipetro",
+    "Petrobras",
+    "Equinor",
+    "Perenco",
+    "PRIO",
+    "TotalEnergies",
+    "Transpetro",
+    "ANP",
     "SLB",
     "Baker Hughes",
     "Weatherford",
@@ -26,16 +40,140 @@
     "Kerui",
     "Inpasa",
     "TAG",
-    "Petrobras",
+    "Click Petróleo e Gás",
+    "eixos",
+    "PetroNotícias",
     "Argentina",
     "Vaca Muerta",
     "YPF",
-    "Vista",
-    "Ecopetrol",
-    "Guiana",
-    "Colômbia"
+    "Vista"
   ],
   "queries": [
+    {
+      "q": "Site oficial: Carmo Energy — página não abriu (leitura de páginas indisponível nesta execução)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: PetroReconcavo — página não abriu (leitura de páginas indisponível nesta execução)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Brava Energia — página não abriu (leitura de páginas indisponível nesta execução)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Origem Energia — página não abriu (leitura de páginas indisponível nesta execução)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Mandacaru Energia — página não abriu (leitura de páginas indisponível nesta execução)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Seacrest Petróleo — página não abriu (leitura de páginas indisponível nesta execução)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: PetroVictory — página não abriu (leitura de páginas indisponível nesta execução)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Alvopetro — página não abriu (leitura de páginas indisponível nesta execução)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Petroborn — página não abriu (leitura de páginas indisponível nesta execução)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Eneva — página não abriu (leitura de páginas indisponível nesta execução)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Petrobras — página não abriu (leitura de páginas indisponível nesta execução)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Equinor — página não abriu (leitura de páginas indisponível nesta execução)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Perenco — página não abriu (leitura de páginas indisponível nesta execução)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: PRIO — página não abriu (leitura de páginas indisponível nesta execução)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: TotalEnergies — página não abriu (leitura de páginas indisponível nesta execução)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Transpetro — página não abriu (leitura de páginas indisponível nesta execução)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: ANP — página não abriu (leitura de páginas indisponível nesta execução)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: SLB — página não abriu (leitura de páginas indisponível nesta execução)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Baker Hughes — página não abriu (leitura de páginas indisponível nesta execução)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Weatherford — página não abriu (leitura de páginas indisponível nesta execução)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Tenaris — página não abriu (leitura de páginas indisponível nesta execução)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Expro — página não abriu (leitura de páginas indisponível nesta execução)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Jereh — página não abriu (leitura de páginas indisponível nesta execução)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Kerui — página não abriu (leitura de páginas indisponível nesta execução)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Inpasa — página não abriu (leitura de páginas indisponível nesta execução)",
+      "ch": "site",
+      "found": 0
+    },
     {
       "q": "Site oficial: Click Petróleo e Gás (categoria Petróleo e Gás) — página não abriu",
       "ch": "site",
@@ -47,7 +185,7 @@
       "found": 0
     },
     {
-      "q": "Site oficial: eixos — sem itens novos desde a última rodada",
+      "q": "Site oficial: eixos — página não abriu",
       "ch": "site",
       "found": 0
     },
@@ -57,67 +195,72 @@
       "found": 0
     },
     {
-      "q": "Site oficial: Agência Petrobras — página não abriu",
+      "q": "PetroReconcavo fato relevante novembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "SLB OR Baker Hughes OR Weatherford Brazil contract November 2026",
+      "q": "Brava Energia fato relevante novembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Tenaris Confab OR Apolo Tubulars OR Expro Brasil novembro 2026",
+      "q": "Eneva fato relevante comunicado novembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Jereh OR Kerui OR Inpasa OR TAG Transportadora Associada de Gás notícia novembro 2026",
+      "q": "PRIO fato relevante comunicado novembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Vaca Muerta YPF Vista Ecopetrol petróleo noticias 29 noviembre 2026",
+      "q": "Petrobras notícia 29 novembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Petrobras exporta pela primeira vez petróleo do pré-sal para o Japão (eixos)",
+      "q": "Carmo Energy OR Origem Energia OR Mandacaru Energia notícia novembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "site:clickpetroleoegas.com.br Petrobras sonda poço",
+      "q": "Petroborn OR Vipetro OR Alvopetro OR PetroVictory novembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "PetroNotícias petróleo gás 28 novembro 2026",
+      "q": "ANP petróleo gás notícia 29 novembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Petrobras notícia hoje 29 de novembro de 2026 petróleo",
+      "q": "Tenaris Confab OR Apolo Tubulars OR Expro Brazil novembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "site:clickpetroleoegas.com.br offshore plataforma FPSO novembro 2026",
+      "q": "Jereh Group news OR Inpasa OR TAG Transportadora Associada de Gás novembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Agência Petrobras novembro 2026 anuncia",
+      "q": "site:clickpetroleoegas.com.br petróleo sonda Petrobras",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Brazil oil drilling contract rig news November 28 2026",
+      "q": "Vaca Muerta YPF Vista noticias 29 noviembre 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "petróleo Argentina Guyana Colombia noticias 28 noviembre 2026 pozos",
+      "q": "Brazil oil gas news November 29 2026 Petrobras Equinor TotalEnergies",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Petroborn petróleo OR Vipetro Espírito Santo",
       "ch": "site",
       "found": 0
     }
@@ -125,50 +268,50 @@
   "sites": [
     {
       "name": "Carmo Energy",
-      "url": "https://carmoenergy.com/noticias",
-      "status": "ok",
+      "url": "https://carmoenergy.com/noticias/",
+      "status": "bloqueado",
       "found": 0
     },
     {
       "name": "PetroReconcavo",
-      "url": "https://ri.petroreconcavo.com.br/fatos-relevantes-comunicados-e-avisos",
+      "url": "https://ri.petroreconcavo.com.br/",
       "status": "bloqueado",
       "found": 0
     },
     {
       "name": "Brava Energia",
       "url": "https://bravaenergia.com/noticias/",
-      "status": "sem_itens",
+      "status": "bloqueado",
       "found": 0
     },
     {
       "name": "Origem Energia",
       "url": "https://www.origemenergia.com/en/press/news/",
-      "status": "ok",
+      "status": "bloqueado",
       "found": 0
     },
     {
       "name": "Mandacaru Energia",
       "url": "https://mandacaruenergia.com.br/noticias/",
-      "status": "sem_itens",
+      "status": "bloqueado",
       "found": 0
     },
     {
       "name": "Seacrest Petróleo",
       "url": "https://seacrestpetroleo.com/news/",
-      "status": "ok",
+      "status": "bloqueado",
       "found": 0
     },
     {
       "name": "PetroVictory",
       "url": "https://www.petrovictoryenergy.com/press-releases/",
-      "status": "ok",
+      "status": "bloqueado",
       "found": 0
     },
     {
       "name": "Alvopetro",
-      "url": "https://alvopetro.com/News-Events",
-      "status": "ok",
+      "url": "https://alvopetro.com/News-Releases",
+      "status": "bloqueado",
       "found": 0
     },
     {
@@ -179,8 +322,8 @@
     },
     {
       "name": "Eneva",
-      "url": "https://ri.eneva.com.br/en/information-to-the-market/cvm-files/",
-      "status": "sem_itens",
+      "url": "https://ri.eneva.com.br/en/information-to-the-market/material-facts-and-notices-to-the-market/",
+      "status": "bloqueado",
       "found": 0
     },
     {
@@ -191,74 +334,74 @@
     },
     {
       "name": "Petrobras",
-      "url": "https://agencia.petrobras.com.br/en/home",
-      "status": "ok",
+      "url": "https://agencia.petrobras.com.br/mais-recentes",
+      "status": "bloqueado",
       "found": 0
     },
     {
       "name": "Equinor",
-      "url": "https://www.equinor.com/news",
-      "status": "ok",
+      "url": "https://www.equinor.com.br/noticias",
+      "status": "bloqueado",
       "found": 0
     },
     {
       "name": "Perenco",
       "url": "https://www.perenco.com/news/",
-      "status": "ok",
+      "status": "bloqueado",
       "found": 0
     },
     {
       "name": "PRIO",
-      "url": "https://ri.prio3.com.br/en/",
-      "status": "sem_itens",
+      "url": "https://ri.prio3.com.br/servicos-aos-investidores/comunicados-e-fatos-relevantes/",
+      "status": "bloqueado",
       "found": 0
     },
     {
       "name": "TotalEnergies",
       "url": "https://totalenergies.com/brazil",
-      "status": "ok",
+      "status": "bloqueado",
       "found": 0
     },
     {
       "name": "Transpetro",
       "url": "https://transpetro.com.br/en_us/transpetro-institucional/noticias/",
-      "status": "ok",
+      "status": "bloqueado",
       "found": 0
     },
     {
       "name": "ANP",
       "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados",
-      "status": "ok",
-      "found": 1
+      "status": "bloqueado",
+      "found": 0
     },
     {
       "name": "SLB",
       "url": "https://investorcenter.slb.com/news-events/news-releases",
-      "status": "ok",
+      "status": "bloqueado",
       "found": 0
     },
     {
       "name": "Baker Hughes",
       "url": "https://www.bakerhughes.com/company/newsroom",
-      "status": "ok",
+      "status": "bloqueado",
       "found": 0
     },
     {
       "name": "Weatherford",
       "url": "https://weatherford.gcs-web.com/news-releases",
-      "status": "sem_itens",
+      "status": "bloqueado",
       "found": 0
     },
     {
       "name": "Tenaris",
       "url": "https://ir.tenaris.com/press-releases",
-      "status": "ok",
+      "status": "bloqueado",
       "found": 0
     },
     {
       "name": "Expro",
-      "url": "https://investors.expro.com/overview/default.aspx",
-      "status": "sem_itens",
+      "url": "https://investors.expro.com/news/Press-Releases/default.aspx",
+      "status": "bloqueado",
       "found": 0
     },
     {
@@ -275,14 +418,14 @@
     },
     {
       "name": "Jereh",
-      "url": "https://jereh.com/en/news/news-detail-616223.htm",
-      "status": "ok",
+      "url": "https://www.jereh.com/en/news/press-release",
+      "status": "bloqueado",
       "found": 0
     },
     {
       "name": "Kerui",
       "url": "https://www.keruigroup.com/en/h-col-114.html",
-      "status": "ok",
+      "status": "bloqueado",
       "found": 0
     },
     {
