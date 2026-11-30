@@ -1,6 +1,6 @@
 {
-  "run_at": "2026-11-29T12:30:00-03:00",
-  "searches": 47,
+  "run_at": "2026-11-29T22:30:00-03:00",
+  "searches": 17,
   "new_items": 0,
   "schedule": {
     "type": "times",
@@ -15,25 +15,25 @@
     "eixos",
     "PetroNotícias",
     "Agência Petrobras",
-    "Carmo Energy",
-    "PetroReconcavo",
-    "Brava Energia",
-    "Origem Energia",
-    "Mandacaru Energia",
-    "Seacrest Petróleo",
-    "PetroVictory",
-    "Alvopetro",
-    "Petroborn",
-    "Eneva",
-    "Vipetro",
+    "SLB",
+    "Baker Hughes",
+    "Weatherford",
+    "Tenaris",
+    "Expro",
+    "Confab",
+    "Apolo Tubulars",
+    "Jereh",
+    "Kerui",
+    "Inpasa",
+    "TAG",
     "Petrobras",
-    "Equinor",
-    "Perenco",
-    "PRIO",
-    "TotalEnergies",
-    "Transpetro",
-    "ANP",
-    "Onshore Nordeste"
+    "Argentina",
+    "Vaca Muerta",
+    "YPF",
+    "Vista",
+    "Ecopetrol",
+    "Guiana",
+    "Colômbia"
   ],
   "queries": [
     {
@@ -62,213 +62,63 @@
       "found": 0
     },
     {
-      "q": "PetroReconcavo OR \"Brava Energia\" OR \"Origem Energia\" OR Eneva OR Alvopetro notícia novembro 2026",
+      "q": "SLB OR Baker Hughes OR Weatherford Brazil contract November 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Carmo Energy OR Mandacaru Energia OR PetroVictory OR Seacrest OR Petroborn OR Vipetro onshore 28 novembro 2026",
+      "q": "Tenaris Confab OR Apolo Tubulars OR Expro Brasil novembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Petrobras notícia 28 novembro 2026",
+      "q": "Jereh OR Kerui OR Inpasa OR TAG Transportadora Associada de Gás notícia novembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Equinor OR PRIO OR TotalEnergies OR Perenco OR Transpetro Brasil 28 novembro 2026",
+      "q": "Vaca Muerta YPF Vista Ecopetrol petróleo noticias 29 noviembre 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "ANP petróleo gás 28 novembro 2026",
+      "q": "Petrobras exporta pela primeira vez petróleo do pré-sal para o Japão (eixos)",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "site:clickpetroleoegas.com.br petróleo Petrobras novembro 2026",
+      "q": "site:clickpetroleoegas.com.br Petrobras sonda poço",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "site:clickpetroleoegas.com.br offshore plataforma sonda",
+      "q": "PetroNotícias petróleo gás 28 novembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "petronoticias.com.br Petrobras contrato novembro 2026",
+      "q": "Petrobras notícia hoje 29 de novembro de 2026 petróleo",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "eixos petróleo e gás onshore notícia 28 de novembro 2026",
+      "q": "site:clickpetroleoegas.com.br offshore plataforma FPSO novembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Petrobras OR ANP OR PRIO \"29 de novembro de 2026\" OR \"28 de novembro de 2026\" petróleo",
+      "q": "Agência Petrobras novembro 2026 anuncia",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "onshore Bahia Sergipe Rio Grande do Norte poços sonda workover novembro 2026",
+      "q": "Brazil oil drilling contract rig news November 28 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "LinkedIn: Carmo Energy",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: PetroReconcavo",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Brava Energia",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Origem Energia",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Mandacaru Energia",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Seacrest Petróleo",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: PetroVictory",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Alvopetro",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Alvopetro",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Petroborn",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Eneva",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Vipetro",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Petrobras",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Equinor",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Perenco",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: PRIO",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: TotalEnergies",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Transpetro",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: ANP",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: SLB",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Baker Hughes",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Weatherford",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Tenaris",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Expro",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Confab",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Apolo Tubulars",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Jereh",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Kerui",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Kerui",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Inpasa",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: TAG",
-      "ch": "linkedin",
+      "q": "petróleo Argentina Guyana Colombia noticias 28 noviembre 2026 pozos",
+      "ch": "site",
       "found": 0
     }
   ],
