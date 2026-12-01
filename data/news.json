@@ -1,6 +1,25 @@
 {
-  "updated_at": "2026-12-01T12:25:00-03:00",
+  "updated_at": "2026-12-01T17:55:00-03:00",
   "items": [
+    {
+      "id": "2026-11-30-anp-consulta-queima-gas",
+      "date": "2026-11-30",
+      "region": "BR",
+      "country": "BR",
+      "operator": "ANP",
+      "category": "regulatorio",
+      "environment": "geral",
+      "relevance": 3,
+      "title_pt": "ANP abre consulta pública para endurecer regras de queima e perda de petróleo e gás",
+      "title_en": "ANP opens public consultation to tighten oil and gas flaring and loss rules",
+      "title_zh": "ANP就收紧油气燃除与损耗规则启动公众咨询",
+      "summary_pt": "A ANP fará consulta de 60 dias e audiência pública sobre a revisão das normas de controle de queima e perda de petróleo e gás natural. A minuta restringe as queimas extraordinárias e elimina a regularização posterior de volumes queimados acima dos limites.",
+      "summary_en": "ANP will hold a 60-day consultation and a public hearing on revising its rules for controlling oil and natural gas flaring and losses. The draft tightens approval of extraordinary flaring and ends after-the-fact regularization of gas flared above authorized limits.",
+      "summary_zh": "ANP将就修订油气燃除与损耗管控规则开展为期60天的公众咨询并举行听证会。草案收紧非常规燃除的审批条件，并取消对超出许可限额燃除气量的事后补办。",
+      "source": "ANP",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533265088225538048/",
+      "via": "linkedin"
+    },
     {
       "id": "2026-11-30-anp-minuta-conteudo-local-tupi",
       "date": "2026-11-30",
