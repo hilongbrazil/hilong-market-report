@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-11-30T12:25:00-03:00",
+  "run_at": "2026-11-30T22:25:00-03:00",
   "searches": 12,
   "new_items": 0,
   "schedule": {
@@ -15,22 +15,24 @@
     "eixos",
     "PetroNotícias",
     "Agência Petrobras",
-    "Carmo Energy",
-    "PetroReconcavo",
-    "Brava Energia",
-    "Origem Energia",
-    "Eneva",
-    "Alvopetro",
-    "Seacrest Petróleo",
-    "Mandacaru Energia",
-    "Vipetro",
-    "Petrobras",
-    "PRIO",
-    "Equinor",
-    "TotalEnergies",
-    "ANP",
-    "Sondas onshore",
-    "Produção pré-sal"
+    "SLB",
+    "Baker Hughes",
+    "Weatherford",
+    "Tenaris",
+    "Confab",
+    "Apolo Tubulars",
+    "Expro",
+    "Jereh",
+    "Kerui",
+    "Inpasa",
+    "TAG",
+    "Vaca Muerta",
+    "YPF",
+    "Vista",
+    "Pluspetrol",
+    "Ecopetrol",
+    "Guiana",
+    "Sondas offshore"
   ],
   "queries": [
     {
@@ -59,37 +61,37 @@
       "found": 0
     },
     {
-      "q": "PetroReconcavo OR Brava Energia OR Origem Energia OR Eneva OR Alvopetro OR Carmo Energy notícia novembro 2026",
+      "q": "SLB OR \"Baker Hughes\" OR Weatherford Brazil contract Petrobras November 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Petrobras OR PRIO OR Equinor OR TotalEnergies Brasil petróleo 30 novembro 2026",
+      "q": "Tenaris OR Confab OR \"Apolo Tubulars\" OR Expro Brasil novembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "ANP petróleo gás notícia 29 novembro 2026",
+      "q": "Jereh OR Kerui OR Inpasa OR \"Transportadora Associada de Gás\" news November 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "site:clickpetroleoegas.com.br Petrobras sonda poço novembro 2026",
+      "q": "Vaca Muerta YPF Vista Ecopetrol Guyana petróleo 30 de noviembre 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "PetroNotícias Petrobras contrato sonda onshore",
+      "q": "site:clickpetroleoegas.com.br Petrobras sonda plataforma",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Brazil oil news Petrobras PRIO Equinor Seacrest Mandacaru Vipetro November 29-30 2026",
+      "q": "YPF Vista Pluspetrol Vaca Muerta perforación equipos noticia hoy",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "ANP boletim produção outubro 2026 pré-sal",
+      "q": "SLB Halliburton Baker Hughes Tenaris Expro Weatherford news this week Brazil Guyana Argentina",
       "ch": "site",
       "found": 0
     }
