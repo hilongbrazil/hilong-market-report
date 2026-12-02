@@ -1,6 +1,25 @@
 {
-  "updated_at": "2026-12-02T06:16:51-03:00",
+  "updated_at": "2026-12-02T10:20:41-03:00",
   "items": [
+    {
+      "id": "2026-12-01-anp-producao-nacional-outubro",
+      "date": "2026-12-01",
+      "region": "BR",
+      "country": "BR",
+      "operator": "ANP",
+      "category": "producao",
+      "environment": "geral",
+      "relevance": 3,
+      "title_pt": "Brasil produz 5,791 milhões de boe/d em outubro, com pré-sal respondendo por 82,1%, segundo a ANP",
+      "title_en": "Brazil produced 5.791 million boe/d in October, with pre-salt at 82.1%, ANP says",
+      "title_zh": "ANP：巴西10月油气产量579.1万桶油当量/日，盐下占82.1%",
+      "summary_pt": "Pelo boletim mensal da ANP, o Brasil extraiu 4,488 milhões de bbl/d de petróleo e 207,05 milhões de m³/d de gás em outubro. O pré-sal somou 4,753 milhões de boe/d, por meio de 204 poços.",
+      "summary_en": "According to ANP's monthly bulletin, Brazil produced 4.488 million bbl/d of oil and 207.05 million m³/d of natural gas in October. Pre-salt output totaled 4.753 million boe/d from 204 wells.",
+      "summary_zh": "据ANP月度公报，巴西10月石油产量448.8万桶/日，天然气产量2.0705亿立方米/日。盐下油气产量合计475.3万桶油当量/日，来自204口井。",
+      "source": "ANP",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533635841223495680/",
+      "via": "linkedin"
+    },
     {
       "id": "2026-12-01-anp-petrobras-producao-outubro",
       "date": "2026-12-01",
