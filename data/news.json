@@ -1,6 +1,25 @@
 {
-  "updated_at": "2026-12-01T17:55:00-03:00",
+  "updated_at": "2026-12-01T22:20:00-03:00",
   "items": [
+    {
+      "id": "2026-12-01-petrobras-gas-sales-portfolio",
+      "date": "2026-12-01",
+      "region": "BR",
+      "country": "BR",
+      "operator": "Petrobras",
+      "category": "mercado",
+      "environment": "geral",
+      "relevance": 3,
+      "title_pt": "Petrobras renova política comercial de gás natural com contratos de 1 a 4 anos e opção de indexar ao Henry Hub",
+      "title_en": "Petrobras revamps its natural gas sales policy with 1–4 year contracts and a Henry Hub indexation option",
+      "title_zh": "Petrobras 更新天然气销售政策，推出 1 至 4 年期合同并可选择挂钩 Henry Hub",
+      "summary_pt": "A diretoria aprovou novos produtos para o mercado cativo e o livre não termelétrico: contratos de 1 a 4 anos com início em 2027 ou 2028, molécula indexada ao Brent ou ao Henry Hub, take or pay de 70% a 90% ao mês e um produto de até 12 anos para nova demanda industrial.",
+      "summary_en": "The board approved new products for captive and non-thermal free-market buyers: 1–4 year contracts starting in 2027 or 2028, Brent or Henry Hub indexation, monthly take-or-pay of 70–90%, and a product of up to 12 years for new industrial demand.",
+      "summary_zh": "Petrobras 董事会批准面向管制市场和非热电自由市场的新产品：1 至 4 年期合同，2027 或 2028 年开始供气，气价可挂钩 Brent 或 Henry Hub，月度照付不议比例 70% 至 90%，并为新增工业需求提供最长 12 年的供气产品。",
+      "source": "Agência Petrobras",
+      "url": "https://agencia.petrobras.com.br/w/negocio/petrobras-atualiza-carteira-de-produtos-para-venda-de-g%C3%A1s-natural-e-amplia-op%C3%A7%C3%B5es-comerciais-para-clientes",
+      "via": "site"
+    },
     {
       "id": "2026-11-30-anp-consulta-queima-gas",
       "date": "2026-11-30",
