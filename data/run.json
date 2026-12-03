@@ -1,7 +1,7 @@
 {
-  "run_at": "2026-12-02T22:15:04-03:00",
-  "searches": 12,
-  "new_items": 0,
+  "run_at": "2026-12-03T06:19:09-03:00",
+  "searches": 84,
+  "new_items": 2,
   "schedule": {
     "type": "times",
     "times": [
@@ -11,43 +11,48 @@
     ]
   },
   "terms": [
-    "eixos",
-    "PetroNotícias",
-    "Agência Petrobras",
     "Click Petróleo e Gás",
+    "Carmo Energy",
+    "PetroReconcavo",
+    "Brava Energia",
+    "Origem Energia",
+    "Mandacaru Energia",
+    "Seacrest Petróleo",
+    "PetroVictory",
+    "Alvopetro",
+    "Petroborn",
+    "Eneva",
+    "Vipetro",
+    "Petrobras",
+    "Equinor",
+    "Perenco",
+    "PRIO",
+    "TotalEnergies",
+    "Transpetro",
+    "Shell",
+    "ANP",
     "SLB",
     "Baker Hughes",
     "Weatherford",
     "Tenaris",
-    "Confab",
     "Expro",
+    "Confab",
+    "Apolo Tubulars",
     "Jereh",
     "Kerui",
-    "Apolo Tubulars",
     "Inpasa",
     "TAG",
-    "Vaca Muerta",
+    "Onshore Nordeste",
     "YPF",
-    "Vista",
-    "Pan American Energy",
-    "ANP"
+    "Vaca Muerta",
+    "Guiana",
+    "Suriname",
+    "Ecopetrol",
+    "Petroperú",
+    "Petroecuador",
+    "YPFB"
   ],
   "queries": [
-    {
-      "q": "eixos petróleo e gás 2 de dezembro de 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "PetroNotícias Petrobras contrato sonda dezembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Agência Petrobras 2 dezembro 2026",
-      "ch": "site",
-      "found": 0
-    },
     {
       "q": "Site oficial: Click Petróleo e Gás (categoria Petróleo e Gás) — página não abriu",
       "ch": "site",
@@ -59,37 +64,282 @@
       "found": 0
     },
     {
-      "q": "site:clickpetroleoegas.com.br Petrobras plataforma sonda poço",
+      "q": "Site oficial: Carmo Energy — página não abriu",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "SLB OR Baker Hughes OR Weatherford Brazil contract December 2026",
+      "q": "Site oficial: PetroReconcavo — página não abriu",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Tenaris OR Confab OR Expro Brasil Petrobras contrato dezembro 2026",
+      "q": "Site oficial: Brava Energia — página não abriu",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Jereh OR Kerui OR Apolo Tubulars OR Inpasa petróleo notícia dezembro 2026",
+      "q": "Site oficial: Origem Energia — página não abriu",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "TAG Transportadora Associada de Gás gasoduto dezembro 2026",
+      "q": "Site oficial: Mandacaru Energia — página não abriu",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Vaca Muerta YPF Vista Pan American perforación 2 diciembre 2026",
+      "q": "Site oficial: Seacrest Petróleo — página não abriu",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "petróleo Brasil notícia 2 dezembro 2026 Petrobras ANP",
+      "q": "Site oficial: PetroVictory — página não abriu",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Alvopetro — página não abriu",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Petroborn — não aberta (leitura de páginas bloqueada nesta execução)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Eneva — não aberta (leitura de páginas bloqueada nesta execução)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Petrobras — não aberta (leitura de páginas bloqueada nesta execução)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Equinor — página não abriu",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Perenco — não aberta (leitura de páginas bloqueada nesta execução)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: PRIO — página não abriu",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: TotalEnergies — página não abriu",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Transpetro — página não abriu",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: ANP — página não abriu",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: SLB — página não abriu",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Baker Hughes — página não abriu",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Weatherford — página não abriu",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Tenaris — página não abriu",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Expro — página não abriu",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Jereh — página não abriu",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Kerui — página não abriu",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Inpasa — página não abriu",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "site:clickpetroleoegas.com.br Petrobras dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "PetroReconcavo fato relevante comunicado ao mercado dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Brava Energia fato relevante dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Eneva fato relevante comunicado dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "PRIO fato relevante comunicado dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Agência Petrobras 2 de dezembro de 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "petróleo e gás Brasil notícia 2 de dezembro de 2026 ANP",
+      "ch": "site",
+      "found": 1
+    },
+    {
+      "q": "clickpetroleoegas Petrobras sonda plataforma poço",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "cenarioenergia.com.br 2026/12/02",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "eixos petróleo e gás 3 de dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "PetroReconcavo OR Origem Energia OR Carmo Energy OR Mandacaru notícia dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Alvopetro OR PetroVictory OR Seacrest OR Petroborn OR Vipetro December 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Equinor OR TotalEnergies OR Perenco OR Shell Brasil petróleo dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "PRIO Bacia de Campos dezembro 2026 Peregrino Frade Wahoo",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "sonda terrestre workover Bahia Sergipe Rio Grande do Norte poços onshore dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "petronoticias.com.br dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "ANP oferta permanente leilão rodada dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "SLB OR Baker Hughes OR Weatherford OR Expro Brazil contract Petrobras December 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Tenaris OR Confab OR Apolo Tubulars OR Jereh OR Kerui Brasil dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "TAG Transportadora Associada de Gás OR Inpasa dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Transpetro notícia dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Equinor Brazil Bacalhau Raia December 2026",
+      "ch": "site",
+      "found": 1
+    },
+    {
+      "q": "gov.br/anp notícias dezembro 2026 ANP aprova",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Shell Brasil OR Bacia Potiguar OR Bacia de Sergipe petróleo notícia 2 dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "YouTube Petrobras OR PRIO OR Brava webcast December 2026",
+      "ch": "youtube",
+      "found": 0
+    },
+    {
+      "q": "Instagram OR X Petrobras ANP PetroReconcavo publicação dezembro 2026",
+      "ch": "instagram",
+      "found": 0
+    },
+    {
+      "q": "Vaca Muerta YPF Vista noticias 2 diciembre 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Vaca Muerta etapas de fractura noviembre 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Guyana ExxonMobil oil news December 2 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Ecopetrol OR Petroperú OR Petroecuador OR YPFB noticia petróleo diciembre 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Staatsolie OR Suriname offshore OR Ecopetrol noticia diciembre 2026",
       "ch": "site",
       "found": 0
     }
