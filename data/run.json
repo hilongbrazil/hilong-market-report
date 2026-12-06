@@ -1,7 +1,7 @@
 {
-  "run_at": "2026-12-05T12:15:48-03:00",
-  "searches": 10,
-  "new_items": 3,
+  "run_at": "2026-12-05T22:20:00-03:00",
+  "searches": 12,
+  "new_items": 0,
   "schedule": {
     "type": "times",
     "times": [
@@ -15,24 +15,25 @@
     "eixos",
     "PetroNotícias",
     "Agência Petrobras",
-    "Carmo Energy",
-    "PetroReconcavo",
-    "Brava Energia",
-    "Origem Energia",
-    "Mandacaru Energia",
-    "Seacrest Petróleo",
-    "PetroVictory",
-    "Alvopetro",
-    "Petroborn",
-    "Eneva",
-    "Vipetro",
+    "SLB",
+    "Baker Hughes",
+    "Weatherford",
+    "Tenaris",
+    "Expro",
+    "Confab",
+    "Apolo Tubulars",
+    "Jereh",
+    "Kerui",
+    "Inpasa",
+    "TAG",
+    "Transocean",
+    "Foresea",
+    "ABPIP",
     "Petrobras",
-    "Equinor",
-    "Perenco",
-    "TotalEnergies",
-    "Transpetro",
-    "ANP",
-    "Onshore Nordeste"
+    "Argentina",
+    "Vaca Muerta",
+    "Colômbia",
+    "Guiana"
   ],
   "queries": [
     {
@@ -46,64 +47,79 @@
       "found": 0
     },
     {
-      "q": "Site oficial: Agência Petrobras (mais recentes) — página não abriu",
+      "q": "Site oficial: PetroNotícias — página não abriu (leitura sem permissão nesta execução)",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Site oficial: PetroNotícias — página não abriu",
+      "q": "Site oficial: eixos — página não abriu (leitura sem permissão nesta execução)",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "eixos petróleo gás notícias 5 dezembro 2026",
+      "q": "Site oficial: Agência Petrobras (mais recentes) — página não abriu (leitura sem permissão nesta execução)",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "PetroReconcavo OR Carmo Energy OR Origem Energia OR Eneva dezembro 2026",
+      "q": "SLB OR \"Baker Hughes\" OR Weatherford Brazil Petrobras contract December 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Mandacaru OR Seacrest OR PetroVictory OR Alvopetro OR Petroborn OR Vipetro onshore dezembro 2026",
+      "q": "Tenaris OR Confab OR Expro Brasil notícia dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Petrobras notícia 4 dezembro 2026",
+      "q": "Jereh OR Kerui OR Inpasa OR \"Apolo Tubulars\" OR \"TAG Transportadora Associada de Gás\" dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Equinor OR Perenco OR TotalEnergies OR Transpetro Brasil dezembro 2026",
+      "q": "Vaca Muerta YPF Ecopetrol Guyana petróleo noticias 5 diciembre 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "ANP petróleo gás 4 dezembro 2026",
+      "q": "PetroNotícias, eixos e Agência Petrobras: notícias de 5 de dezembro de 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "site:clickpetroleoegas.com.br petrobras sonda poço dezembro 2026",
+      "q": "Click Petróleo e Gás: petróleo, offshore, sondas, Petrobras (dezembro 2026)",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "site:petronoticias.com.br petróleo dezembro 2026",
-      "ch": "site",
-      "found": 2
-    },
-    {
-      "q": "onshore Bahia Sergipe Potiguar petróleo poço notícia 4 de dezembro 2026",
+      "q": "SLB Baker Hughes Weatherford Expro news release December 4 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Click Petróleo e Gás Petrobras plataforma contrato 5 de dezembro de 2026",
+      "q": "Transocean conclui compra Valaris dezembro 2026",
       "ch": "site",
-      "found": 1
+      "found": 0
+    },
+    {
+      "q": "ABPIP petroleiras independentes medidas Congresso dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Foresea US$ 1,7 bilhão contratos sondas PRIO Petrobras 2027",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Petrobras anuncia 5 de dezembro de 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Guyana ExxonMobil OR Staatsolie OR Ecopetrol oil news December 5 2026",
+      "ch": "site",
+      "found": 0
     }
   ],
   "sites": [
