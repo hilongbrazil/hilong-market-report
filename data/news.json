@@ -1,6 +1,25 @@
 {
-  "updated_at": "2026-12-06T22:25:00-03:00",
+  "updated_at": "2026-12-07T06:17:06-03:00",
   "items": [
+    {
+      "id": "2026-12-06-exxonmobil-stabroek-exploracao-licenca",
+      "date": "2026-12-06",
+      "region": "SA",
+      "country": "GY",
+      "operator": "ExxonMobil",
+      "category": "exploracao",
+      "environment": "offshore",
+      "relevance": 2,
+      "title_en": "ExxonMobil steps up exploration in Guyana's Stabroek Block ahead of next year's licence expiry",
+      "title_pt": "ExxonMobil intensifica exploração no bloco Stabroek, na Guiana, antes do fim da licença no próximo ano",
+      "title_zh": "ExxonMobil 加快圭亚那 Stabroek 区块勘探，勘探许可证将于明年到期",
+      "summary_en": "ExxonMobil is ramping up oil exploration in Guyana's Stabroek Block as the exploration licence for the area is set to expire next year, Kaieteur News reports.",
+      "summary_pt": "A ExxonMobil está intensificando a exploração de petróleo no bloco Stabroek, na Guiana, já que a licença de exploração da área vence no próximo ano, informa o Kaieteur News.",
+      "summary_zh": "据 Kaieteur News 报道，由于圭亚那 Stabroek 区块的勘探许可证将于明年到期，ExxonMobil 正加快该区块的石油勘探。",
+      "source": "Kaieteur News",
+      "url": "https://kaieteurnewsonline.com/2026/12/06/exxon-ramps-up-oil-exploration-in-stabroek-block-as-licence-set-to-expire-next-year/",
+      "via": "site"
+    },
     {
       "id": "2026-12-04-transocean-conclui-compra-valaris",
       "date": "2026-12-04",
