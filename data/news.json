@@ -1,6 +1,25 @@
 {
-  "updated_at": "2026-12-05T12:15:48-03:00",
+  "updated_at": "2026-12-06T22:25:00-03:00",
   "items": [
+    {
+      "id": "2026-12-04-transocean-conclui-compra-valaris",
+      "date": "2026-12-04",
+      "region": "BR",
+      "country": "BR",
+      "operator": "Transocean",
+      "category": "fusoes",
+      "environment": "offshore",
+      "relevance": 3,
+      "title_pt": "Transocean conclui compra da Valaris e chega a 68 sondas offshore, várias contratadas pela Petrobras até 2030",
+      "title_en": "Transocean closes its Valaris takeover, reaching 68 offshore rigs, several under Petrobras contracts to 2030",
+      "title_zh": "Transocean 完成收购 Valaris，海上钻机增至 68 座，多座与 Petrobras 的合同延续至 2030 年",
+      "summary_pt": "Concluída em 1º de dezembro, a operação, paga em ações, forma uma frota de 33 navios-sonda, 7 semissubmersíveis e 28 jackups, com carteira de cerca de US$ 12,7 bilhões. No Brasil, a Petrobras estendeu Deepwater Orion e Deepwater Corcovado e a DS-4 da Valaris até 2030.",
+      "summary_en": "Completed on 1 December in an all-stock deal, the merger creates a fleet of 33 drillships, 7 semisubmersibles and 28 jackups with a backlog of about US$ 12.7 bn. In Brazil, Petrobras has extended Deepwater Orion, Deepwater Corcovado and Valaris' DS-4 into 2030.",
+      "summary_zh": "该交易以全股票方式于 12 月 1 日完成，合并后船队包括 33 艘钻井船、7 座半潜式钻井平台和 28 座自升式钻井平台，在手合同约 127 亿美元。在巴西，Petrobras 已将 Deepwater Orion、Deepwater Corcovado 及 Valaris 的 DS-4 钻机合同延长至 2030 年。",
+      "source": "Click Petróleo e Gás",
+      "url": "https://clickpetroleoegas.com.br/transocean-conclui-compra-valaris-68-sondas-offshore-brasil-ctl01",
+      "via": "site"
+    },
     {
       "id": "2026-12-05-petrobras-cnooc-ia-perfuracao",
       "date": "2026-12-05",
