@@ -1,6 +1,25 @@
 {
-  "updated_at": "2026-12-07T06:17:06-03:00",
+  "updated_at": "2026-12-07T12:35:00-03:00",
   "items": [
+    {
+      "id": "2026-12-07-petrobras-p80-chega-buzios",
+      "date": "2026-12-07",
+      "region": "BR",
+      "country": "BR",
+      "operator": "Petrobras",
+      "category": "producao",
+      "environment": "offshore",
+      "relevance": 4,
+      "title_pt": "Petrobras informa que a plataforma P-80 já chegou ao campo de Búzios, no pré-sal",
+      "title_en": "Petrobras says the P-80 platform has reached the Búzios field in the pre-salt",
+      "title_zh": "Petrobras 称 P-80 平台已抵达盐下 Búzios 油田",
+      "summary_pt": "A Petrobras comunicou que a plataforma P-80 já está posicionada no campo de Búzios, onde vai reforçar a produção de petróleo do pré-sal.",
+      "summary_en": "Petrobras announced that the P-80 platform is already positioned at the Búzios field, where it will add to the company's pre-salt oil production.",
+      "summary_zh": "Petrobras 宣布，P-80 平台已就位于 Búzios 油田，将用于提升盐下石油产量。",
+      "source": "Tribuna do Sertão",
+      "url": "https://www.tribunadosertao.com.br/geral/2026/12/07/1038786-petrobras-informa-que-plataforma-p-80-ja-esta-no-campo-de-buzios",
+      "via": "site"
+    },
     {
       "id": "2026-12-06-exxonmobil-stabroek-exploracao-licenca",
       "date": "2026-12-06",

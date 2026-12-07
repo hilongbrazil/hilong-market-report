@@ -1,6 +1,6 @@
 {
-  "run_at": "2026-12-07T06:17:06-03:00",
-  "searches": 71,
+  "run_at": "2026-12-07T12:35:00-03:00",
+  "searches": 12,
   "new_items": 1,
   "schedule": {
     "type": "times",
@@ -11,6 +11,10 @@
     ]
   },
   "terms": [
+    "eixos",
+    "PetroNotícias",
+    "Agência Petrobras",
+    "Click Petróleo e Gás",
     "Carmo Energy",
     "PetroReconcavo",
     "Brava Energia",
@@ -29,150 +33,11 @@
     "TotalEnergies",
     "Transpetro",
     "ANP",
-    "SLB",
-    "Baker Hughes",
-    "Weatherford",
-    "Tenaris",
-    "Confab",
-    "Expro",
-    "Apolo Tubulars",
-    "Jereh",
-    "Kerui",
-    "Inpasa",
-    "TAG",
-    "Shell",
-    "Click Petróleo e Gás",
-    "Sondas terrestres",
-    "Argentina",
-    "Vaca Muerta",
-    "Colômbia",
-    "Guiana",
-    "Suriname",
-    "Peru",
-    "Equador",
-    "Bolívia"
+    "Nordeste onshore",
+    "sondas terrestres",
+    "workover"
   ],
   "queries": [
-    {
-      "q": "Site oficial: 25 páginas da tabela de sites oficiais (Carmo Energy a Inpasa) — nenhuma abriu (leitura de páginas sem permissão nesta execução); feitas as buscas da coluna \"Se falhar\"",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Carmo Energy petróleo dezembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "PetroReconcavo fato relevante comunicado ao mercado",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Brava Energia fato relevante dezembro",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Origem Energia Alagoas gás notícia",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Mandacaru Energia Seacrest Petróleo notícia dezembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "PetroVictory Energy press release December 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Alvopetro news release December 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Petroborn petróleo Rio Grande do Norte",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Eneva fato relevante comunicado dezembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Vipetro petróleo Espírito Santo",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Petrobras notícia 7 de dezembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Equinor Brasil Raia Bacalhau Peregrino notícia dezembro",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Perenco Brasil Pargo Bacia de Campos",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "PRIO fato relevante comunicado Peregrino Wahoo dezembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "TotalEnergies Brasil Mero Atapu Sépia notícia",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Transpetro notícia dezembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "ANP notícias comunicados dezembro 2026 oferta permanente",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "SLB Baker Hughes Weatherford Brazil contract December 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Tenaris Confab Brasil contrato Petrobras 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Expro Brazil contract 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Apolo Tubulars Dexxos tubos OCTG",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Jereh Group Kerui petroleum news December 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "TAG Transportadora Associada de Gás Inpasa notícia dezembro 2026",
-      "ch": "site",
-      "found": 0
-    },
     {
       "q": "Site oficial: Click Petróleo e Gás (categoria Petróleo e Gás) — página não abriu (leitura de páginas sem permissão nesta execução)",
       "ch": "site",
@@ -184,109 +49,79 @@
       "found": 0
     },
     {
-      "q": "Petrobras 6 de dezembro 2026 plataforma poço contrato",
+      "q": "Site oficial: eixos (Petróleo e Gás) — página não abriu (leitura de páginas sem permissão nesta execução)",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "site:clickpetroleoegas.com.br petróleo Petrobras sonda poço",
+      "q": "Site oficial: PetroNotícias — página não abriu (leitura de páginas sem permissão nesta execução)",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "clickpetroleoegas setor offshore plataforma FPSO dezembro 2026",
+      "q": "Site oficial: Agência Petrobras — página não abriu (leitura de páginas sem permissão nesta execução)",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "eixos petróleo e gás notícias hoje",
+      "q": "PetroReconcavo OR \"Carmo Energy\" OR \"Brava Energia\" OR \"Origem Energia\" dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "PetroNotícias petróleo dezembro 2026",
+      "q": "Mandacaru Energia OR Seacrest OR PetroVictory OR Alvopetro OR Petroborn OR Vipetro notícia dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Agência Petrobras notícias dezembro 2026",
+      "q": "Eneva fato relevante dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Petrobras aprova dividendos extraordinários R$ 15,6 bilhões",
+      "q": "Petrobras sonda contrato notícia 6 dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Petrobras prevê perfurar novo poço na costa do Amapá primeiro trimestre 2027",
+      "q": "Equinor OR PRIO OR TotalEnergies OR Perenco OR Transpetro Brasil dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Petrobras Margem Equatorial novo poço Amapá 2027 cronograma dezembro",
+      "q": "ANP petróleo notícia 7 dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Petrobras YouTube vídeo dezembro 2026 plataforma",
-      "ch": "youtube",
-      "found": 0
-    },
-    {
-      "q": "petróleo gás Brasil notícia \"7 de dezembro de 2026\"",
+      "q": "clickpetroleoegas petróleo sonda Petrobras dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Shell Brasil Gato do Mato Orca notícia dezembro 2026",
+      "q": "petronoticias.com.br notícias 7 de dezembro de 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "sondas terrestres workover contrato Bahia Sergipe Rio Grande do Norte dezembro 2026",
+      "q": "eixos petróleo e gás onshore Nordeste dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "YPF Vista Vaca Muerta noticias 6 diciembre 2026",
+      "q": "Agência Petrobras notícia 7 dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Vaca Muerta petróleo 7 de diciembre 2026",
+      "q": "sonda terrestre workover Bahia Sergipe Rio Grande do Norte poço dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Argentina récord producción petróleo noviembre 2026 Vaca Muerta barriles diarios",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Ecopetrol noticias diciembre 2026 perforación",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Guyana Suriname oil news December 2026 ExxonMobil Staatsolie",
+      "q": "Petrobras PRIO Brava pré-sal plataforma notícia hoje 7 dezembro 2026",
       "ch": "site",
       "found": 1
-    },
-    {
-      "q": "Exxon ramps up oil exploration Stabroek licence expire next year",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Govt demands independent audit of Longtail reserves Kaieteur",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Petroperú Petroecuador YPFB PDVSA petróleo noticias diciembre 2026",
-      "ch": "site",
-      "found": 0
     }
   ],
   "sites": [
