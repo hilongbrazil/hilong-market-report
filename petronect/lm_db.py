@@ -22,8 +22,7 @@ O status (pending/approved/rejected) só muda pelo Centro."""
 import json, os, subprocess, sys
 
 URL = "https://wmekochxazvxcghykcgg.supabase.co/rest/v1/rpc/"
-ANON = ("eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6IndtZWtvY2h4YXp2eGNnaHlrY2dnIiwicm9sZSI6ImFub24iLCJp"
-        "YXQiOjE3ODgwNDI4MzUsImV4cCI6MjEwMzYxODgzNX0.jtbf1YjazW25IYOZZyvT3zfuCprMHMZyJ8HE_Ges_H8")   # chave pública (a mesma do site)
+ANON = "sb_publishable_bo_mVtJ6PmBfmaRsxnKxIQ_MmfqjmYF"   # chave pública publicável (a mesma do site; desde 09/12/2026 no lugar da anon antiga)
 
 
 def call(fn, body):

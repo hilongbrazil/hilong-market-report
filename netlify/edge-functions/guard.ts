@@ -5,7 +5,7 @@
 import type { Context } from "https://edge.netlify.com";
 
 const SUPABASE_URL = "https://wmekochxazvxcghykcgg.supabase.co";
-const ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6IndtZWtvY2h4YXp2eGNnaHlrY2dnIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODgwNDI4MzUsImV4cCI6MjEwMzYxODgzNX0.jtbf1YjazW25IYOZZyvT3zfuCprMHMZyJ8HE_Ges_H8";
+const ANON_KEY = "sb_publishable_bo_mVtJ6PmBfmaRsxnKxIQ_MmfqjmYF";   // chave publicável (desde 09/12/2026 no lugar da anon antiga)
 const LOGIN = "https://hilongbrazil.com/#acesso";
 
 // tokens já conferidos nesta instância (evita perguntar ao Supabase a cada arquivo)
