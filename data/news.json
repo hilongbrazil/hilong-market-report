@@ -1,6 +1,25 @@
 {
-  "updated_at": "2026-12-10T06:17:09-03:00",
+  "updated_at": "2026-12-10T06:48:42-03:00",
   "items": [
+    {
+      "id": "2026-12-09-petrobras-microsoft-ccs-mou",
+      "date": "2026-12-09",
+      "region": "BR",
+      "country": "BR",
+      "operator": "Petrobras",
+      "category": "investimentos",
+      "environment": "geral",
+      "relevance": 3,
+      "title_pt": "Petrobras e Microsoft assinam memorando para avaliar captura e armazenamento de carbono",
+      "title_en": "Petrobras and Microsoft sign MoU to assess carbon capture and storage cooperation",
+      "title_zh": "Petrobras 与微软签署谅解备忘录，评估碳捕集与封存合作",
+      "summary_pt": "A Petrobras firmou com a Microsoft do Brasil um memorando de entendimento para avaliar colaboração em captura e armazenamento de carbono e remoção de CO₂ com armazenamento geológico, usando IA, nuvem e gestão de dados no monitoramento e na verificação.",
+      "summary_en": "Petrobras signed a memorandum of understanding with Microsoft Brazil to evaluate cooperation on carbon capture and storage and CO₂ removal tied to geological storage, applying AI, cloud computing and data management to monitoring and verification.",
+      "summary_zh": "Petrobras 与微软巴西公司签署谅解备忘录，评估在碳捕集与封存（CCS）及结合地质封存的二氧化碳移除方面的合作，将人工智能、云计算和数据管理应用于监测、核查等环节。",
+      "source": "Petrobras",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536497496559276034/",
+      "via": "linkedin"
+    },
     {
       "id": "2026-12-09-ypf-mendoza-exploracao-2027",
       "date": "2026-12-09",
