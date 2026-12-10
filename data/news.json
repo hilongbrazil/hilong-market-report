@@ -1,6 +1,25 @@
 {
-  "updated_at": "2026-12-09T06:20:00-03:00",
+  "updated_at": "2026-12-10T06:17:09-03:00",
   "items": [
+    {
+      "id": "2026-12-09-ypf-mendoza-exploracao-2027",
+      "date": "2026-12-09",
+      "region": "SA",
+      "country": "AR",
+      "operator": "YPF",
+      "category": "exploracao",
+      "environment": "onshore",
+      "relevance": 2,
+      "title_pt": "YPF vai acelerar a exploração de Vaca Muerta em Mendoza e projeta somar 100 mil barris de produção em 2027",
+      "title_en": "YPF to speed up Vaca Muerta exploration in Mendoza and projects adding 100,000 barrels of output in 2027",
+      "title_zh": "YPF 将加快门多萨省 Vaca Muerta 勘探，预计 2027 年新增 10 万桶产量",
+      "summary_pt": "A YPF pretende acelerar a exploração da formação Vaca Muerta na província de Mendoza e projeta incorporar 100 mil barris de produção em 2027, segundo o Neuquén al Instante.",
+      "summary_en": "YPF intends to accelerate exploration of the Vaca Muerta formation in Mendoza province and projects adding 100,000 barrels of production in 2027, according to Neuquén al Instante.",
+      "summary_zh": "据 Neuquén al Instante 报道，YPF 计划加快门多萨省 Vaca Muerta 地层的勘探工作，并预计 2027 年新增 10 万桶产量。",
+      "source": "Neuquén al Instante",
+      "url": "https://www.neuquenalinstante.com.ar/noticias/2026/12/09/150198-ypf-acelerara-la-exploracion-de-vaca-muerta-en-mendoza-y-proyecta-incorporar-100000-barriles-de-produccion-en-2027",
+      "via": "site"
+    },
     {
       "id": "2026-12-07-prio-capex-2027-550mn",
       "date": "2026-12-07",
