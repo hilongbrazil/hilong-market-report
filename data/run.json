@@ -1,7 +1,7 @@
 {
-  "run_at": "2026-12-10T12:32:00-03:00",
-  "searches": 17,
-  "new_items": 0,
+  "run_at": "2026-12-10T22:16:15-03:00",
+  "searches": 9,
+  "new_items": 5,
   "schedule": {
     "type": "times",
     "times": [
@@ -15,111 +15,72 @@
     "eixos",
     "PetroNotícias",
     "Agência Petrobras",
-    "Carmo Energy",
-    "PetroReconcavo",
-    "Brava Energia",
-    "Origem Energia",
-    "Mandacaru Energia",
-    "Seacrest Petróleo",
-    "PetroVictory",
-    "Alvopetro",
-    "Petroborn",
-    "Eneva",
+    "SLB",
+    "Baker Hughes",
+    "Weatherford",
+    "Tenaris",
+    "Confab",
+    "Expro",
+    "Apolo Tubulars",
+    "Jereh",
+    "Kerui",
+    "Inpasa",
+    "TAG",
     "Petrobras",
-    "Equinor",
-    "Perenco",
-    "PRIO",
-    "TotalEnergies",
-    "Transpetro",
-    "ANP",
-    "Nordeste onshore",
-    "sondas terrestres"
+    "Constellation",
+    "Foresea",
+    "Argentina",
+    "Vaca Muerta",
+    "YPF",
+    "Vista Energy",
+    "Colômbia",
+    "Guiana"
   ],
   "queries": [
     {
-      "q": "Site oficial: Click Petróleo e Gás (categoria Petróleo e Gás)",
+      "q": "SLB OR \"Baker Hughes\" OR Weatherford Brazil contract December 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Site oficial: Click Petróleo e Gás (categoria Setor Offshore)",
+      "q": "Tenaris OR Confab OR Expro Brasil petróleo dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Site oficial: eixos",
+      "q": "Jereh OR Kerui OR \"Apolo Tubulars\" OR Inpasa OR \"TAG Transportadora Associada de Gás\" notícia dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Site oficial: PetroNotícias",
+      "q": "Vaca Muerta YPF Vista Ecopetrol Guyana oil news December 10 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Site oficial: Agência Petrobras",
+      "q": "site:clickpetroleoegas.com.br petróleo gás Petrobras sonda poço 10 dezembro 2026",
+      "ch": "site",
+      "found": 1
+    },
+    {
+      "q": "site:petronoticias.com.br OR site:eixos.com.br OR site:agencia.petrobras.com.br petróleo gás 10 dezembro 2026",
+      "ch": "site",
+      "found": 2
+    },
+    {
+      "q": "Brazil oil gas news December 10 2026 Petrobras contract rig",
+      "ch": "site",
+      "found": 1
+    },
+    {
+      "q": "Constellation Foresea fusão sondas",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "PetroReconcavo OR \"Brava Energia\" OR \"Origem Energia\" OR Eneva petróleo notícia dezembro 2026",
+      "q": "Constellation Oil Services Foresea merger announcement",
       "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Carmo Energy OR Mandacaru Energia OR Alvopetro OR PetroVictory OR Seacrest OR Petroborn onshore 10 dezembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Petrobras anuncia 10 de dezembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "ANP petróleo dezembro 2026 oferta permanente produção",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "site:clickpetroleoegas.com.br petróleo Petrobras sonda poço dezembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "site:petronoticias.com.br Petrobras contrato sonda",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "site:eixos.com.br petróleo e gás dezembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Equinor OR PRIO OR TotalEnergies OR Perenco OR Transpetro Brasil notícia 9 dezembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "PRIO Cade aprova compra 20% Equinor Peregrino",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "sonda terrestre workover Bahia OR Rio Grande do Norte OR Sergipe petróleo onshore dezembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Petrobras plataforma OR poço OR contrato \"9 de dezembro\" OR \"10 de dezembro\" 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Eneva OR PetroReconcavo OR \"Brava Energia\" fato relevante dezembro 2026",
-      "ch": "site",
-      "found": 0
+      "found": 1
     }
   ],
   "sites": [
