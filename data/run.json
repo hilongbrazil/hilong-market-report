@@ -1,6 +1,6 @@
 {
-  "run_at": "2026-12-11T22:16:29-03:00",
-  "searches": 11,
+  "run_at": "2026-12-12T06:15:53-03:00",
+  "searches": 58,
   "new_items": 4,
   "schedule": {
     "type": "times",
@@ -11,10 +11,24 @@
     ]
   },
   "terms": [
-    "Click Petróleo e Gás",
-    "eixos",
-    "PetroNotícias",
-    "Agência Petrobras",
+    "Carmo Energy",
+    "PetroReconcavo",
+    "Brava Energia",
+    "Origem Energia",
+    "Mandacaru Energia",
+    "Seacrest Petróleo",
+    "PetroVictory",
+    "Alvopetro",
+    "Petroborn",
+    "Eneva",
+    "Vipetro",
+    "Petrobras",
+    "Equinor",
+    "Perenco",
+    "PRIO",
+    "TotalEnergies",
+    "Transpetro",
+    "ANP",
     "SLB",
     "Baker Hughes",
     "Weatherford",
@@ -26,16 +40,143 @@
     "Kerui",
     "Inpasa",
     "TAG",
+    "Click Petróleo e Gás",
+    "eixos",
+    "PetroNotícias",
+    "sondas terrestres",
     "Argentina",
     "Vaca Muerta",
     "YPF",
-    "Vista",
-    "Pan American Energy",
     "Ecopetrol",
     "Guiana",
     "Venezuela"
   ],
   "queries": [
+    {
+      "q": "Site oficial: Carmo Energy",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: PetroReconcavo",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Brava Energia",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Origem Energia",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Mandacaru Energia",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Seacrest Petróleo",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: PetroVictory",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Alvopetro",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Petroborn",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Eneva",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Petrobras",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Equinor",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Perenco",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: PRIO",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: TotalEnergies",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Transpetro",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: ANP",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: SLB",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Baker Hughes",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Weatherford",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Tenaris",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Expro",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Jereh",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Kerui",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Inpasa",
+      "ch": "site",
+      "found": 0
+    },
     {
       "q": "Site oficial: Click Petróleo e Gás (categoria Petróleo e Gás)",
       "ch": "site",
@@ -47,47 +188,157 @@
       "found": 0
     },
     {
-      "q": "Site oficial: eixos",
-      "ch": "site",
-      "found": 3
-    },
-    {
-      "q": "Site oficial: PetroNotícias",
+      "q": "clickpetroleoegas petróleo 12 dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Site oficial: Agência Petrobras",
+      "q": "Petrobras notícia 12 de dezembro de 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "SLB OR \"Baker Hughes\" OR Weatherford OR Expro Brazil Petrobras contract December 2026",
+      "q": "PetroReconcavo fato relevante dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Tenaris OR Confab OR \"Apolo Tubulars\" OR Jereh OR Kerui Brasil dezembro 2026",
+      "q": "Brava Energia fato relevante dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Inpasa OR \"TAG Transportadora Associada de Gás\" notícia dezembro 2026",
+      "q": "Eneva comunicado ao mercado dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Vaca Muerta YPF Ecopetrol Guyana petróleo 11 diciembre 2026",
+      "q": "PRIO comunicado fato relevante dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Baker Hughes OR Expro OR SLB announces award Latin America Brazil December 10 2026",
+      "q": "Click Petróleo e Gás setor offshore",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "site:clickpetroleoegas.com.br Petrobras dezembro 2026",
       "ch": "site",
       "found": 1
     },
     {
-      "q": "Vista OR Pluspetrol OR \"Pan American Energy\" OR Ecopetrol perforación anuncia diciembre 2026",
+      "q": "site:eixos.com.br petróleo e gás 11 dezembro 2026",
+      "ch": "site",
+      "found": 1
+    },
+    {
+      "q": "site:petronoticias.com.br sonda contrato dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Agência Petrobras (mais recentes)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Carmo Energy notícias dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Origem Energia Alagoas dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Mandacaru Energia OR Seacrest Petróleo OR PetroVictory dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Alvopetro news release December 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Petroborn OR Vipetro petróleo 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Equinor Brasil OR TotalEnergies Brasil OR Perenco Brasil dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Transpetro notícia dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "ANP notícias comunicados oferta permanente dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "SLB OR Baker Hughes OR Weatherford Brazil contract December 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Tenaris Confab OR Apolo Tubulars OR Expro Brazil December 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Jereh Group news OR Kerui petroleum December 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Inpasa OR TAG Transportadora Associada de Gás dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "sonda terrestre workover contrato Bahia Sergipe RN dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "PetroReconcavo produção novembro 2026",
+      "ch": "site",
+      "found": 1
+    },
+    {
+      "q": "Petrobras 11 dezembro 2026 plataforma poço",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Brazil oil gas news December 12 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Vaca Muerta YPF noticias 11 diciembre 2026",
+      "ch": "site",
+      "found": 1
+    },
+    {
+      "q": "Ecopetrol noticias diciembre 2026 perforación",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Guyana Stabroek ExxonMobil news December 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "PDVSA Venezuela petróleo noticias diciembre 2026",
       "ch": "site",
       "found": 0
     }
@@ -103,7 +354,7 @@
       "name": "PetroReconcavo",
       "url": "https://ri.petroreconcavo.com.br/",
       "status": "bloqueado",
-      "found": 0
+      "found": 1
     },
     {
       "name": "Brava Energia",
@@ -161,8 +412,8 @@
     },
     {
       "name": "Petrobras",
-      "url": "https://agencia.petrobras.com.br/mais-recentes",
-      "status": "bloqueado",
+      "url": "https://agencia.petrobras.com.br/listar-editoria",
+      "status": "ok",
       "found": 0
     },
     {
@@ -205,7 +456,7 @@
       "name": "SLB",
       "url": "https://investorcenter.slb.com/news-events/news-releases",
       "status": "bloqueado",
-      "found": 1
+      "found": 0
     },
     {
       "name": "Baker Hughes",
