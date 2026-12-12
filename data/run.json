@@ -1,7 +1,7 @@
 {
-  "run_at": "2026-12-11T12:20:00-03:00",
-  "searches": 10,
-  "new_items": 0,
+  "run_at": "2026-12-11T22:16:29-03:00",
+  "searches": 11,
+  "new_items": 4,
   "schedule": {
     "type": "times",
     "times": [
@@ -15,25 +15,25 @@
     "eixos",
     "PetroNotícias",
     "Agência Petrobras",
-    "Carmo Energy",
-    "PetroReconcavo",
-    "Brava Energia",
-    "Origem Energia",
-    "Mandacaru Energia",
-    "Seacrest Petróleo",
-    "PetroVictory",
-    "Alvopetro",
-    "Petroborn",
-    "Eneva",
-    "Vipetro",
-    "Petrobras",
-    "Equinor",
-    "Perenco",
-    "PRIO",
-    "TotalEnergies",
-    "Transpetro",
-    "ANP",
-    "sondas"
+    "SLB",
+    "Baker Hughes",
+    "Weatherford",
+    "Tenaris",
+    "Expro",
+    "Confab",
+    "Apolo Tubulars",
+    "Jereh",
+    "Kerui",
+    "Inpasa",
+    "TAG",
+    "Argentina",
+    "Vaca Muerta",
+    "YPF",
+    "Vista",
+    "Pan American Energy",
+    "Ecopetrol",
+    "Guiana",
+    "Venezuela"
   ],
   "queries": [
     {
@@ -49,7 +49,7 @@
     {
       "q": "Site oficial: eixos",
       "ch": "site",
-      "found": 0
+      "found": 3
     },
     {
       "q": "Site oficial: PetroNotícias",
@@ -62,27 +62,32 @@
       "found": 0
     },
     {
-      "q": "Carmo Energy OR PetroReconcavo OR \"Brava Energia\" OR \"Origem Energia\" notícia dezembro 2026",
+      "q": "SLB OR \"Baker Hughes\" OR Weatherford OR Expro Brazil Petrobras contract December 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Eneva OR Alvopetro OR \"Mandacaru Energia\" OR PetroVictory OR Petroborn OR Vipetro OR Seacrest petróleo dezembro 2026",
+      "q": "Tenaris OR Confab OR \"Apolo Tubulars\" OR Jereh OR Kerui Brasil dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Petrobras sonda poço contrato 11 dezembro 2026",
+      "q": "Inpasa OR \"TAG Transportadora Associada de Gás\" notícia dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "PRIO OR Equinor OR TotalEnergies OR Perenco OR Transpetro Brasil petróleo dezembro 2026",
+      "q": "Vaca Muerta YPF Ecopetrol Guyana petróleo 11 diciembre 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "ANP petróleo gás aprova oferta permanente dezembro 2026",
+      "q": "Baker Hughes OR Expro OR SLB announces award Latin America Brazil December 10 2026",
+      "ch": "site",
+      "found": 1
+    },
+    {
+      "q": "Vista OR Pluspetrol OR \"Pan American Energy\" OR Ecopetrol perforación anuncia diciembre 2026",
       "ch": "site",
       "found": 0
     }
