@@ -1,6 +1,6 @@
 {
-  "run_at": "2026-12-12T06:15:53-03:00",
-  "searches": 58,
+  "run_at": "2026-12-14T06:17:11-03:00",
+  "searches": 77,
   "new_items": 4,
   "schedule": {
     "type": "times",
@@ -43,12 +43,13 @@
     "Click Petróleo e Gás",
     "eixos",
     "PetroNotícias",
+    "TN Petróleo",
     "sondas terrestres",
     "Argentina",
     "Vaca Muerta",
-    "YPF",
     "Ecopetrol",
     "Guiana",
+    "Peru",
     "Venezuela"
   ],
   "queries": [
@@ -188,72 +189,27 @@
       "found": 0
     },
     {
-      "q": "clickpetroleoegas petróleo 12 dezembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Petrobras notícia 12 de dezembro de 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "PetroReconcavo fato relevante dezembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Brava Energia fato relevante dezembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Eneva comunicado ao mercado dezembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "PRIO comunicado fato relevante dezembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Click Petróleo e Gás setor offshore",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "site:clickpetroleoegas.com.br Petrobras dezembro 2026",
+      "q": "Brava Energia notícia dezembro 2026",
       "ch": "site",
       "found": 1
     },
     {
-      "q": "site:eixos.com.br petróleo e gás 11 dezembro 2026",
-      "ch": "site",
-      "found": 1
-    },
-    {
-      "q": "site:petronoticias.com.br sonda contrato dezembro 2026",
+      "q": "PetroReconcavo dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Site oficial: Agência Petrobras (mais recentes)",
+      "q": "Carmo Energy notícias",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Carmo Energy notícias dezembro 2026",
+      "q": "Origem Energia Alagoas gás notícia",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Origem Energia Alagoas dezembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Mandacaru Energia OR Seacrest Petróleo OR PetroVictory dezembro 2026",
+      "q": "PetroVictory Energy OR Mandacaru Energia OR Seacrest Petróleo December 2026",
       "ch": "site",
       "found": 0
     },
@@ -263,12 +219,32 @@
       "found": 0
     },
     {
-      "q": "Petroborn OR Vipetro petróleo 2026",
+      "q": "Petroborn OR Vipetro OR Seacrest Petróleo petróleo dezembro",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Equinor Brasil OR TotalEnergies Brasil OR Perenco Brasil dezembro 2026",
+      "q": "Eneva fato relevante comunicado dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Petrobras notícias 13 de dezembro de 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Petrobras pré-sal Búzios notícia fim de semana 12 13 dezembro",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Equinor Brasil OR TotalEnergies Brasil OR Perenco Brasil notícia dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "PRIO fato relevante comunicado dezembro 2026",
       "ch": "site",
       "found": 0
     },
@@ -278,7 +254,7 @@
       "found": 0
     },
     {
-      "q": "ANP notícias comunicados oferta permanente dezembro 2026",
+      "q": "ANP oferta permanente dezembro 2026",
       "ch": "site",
       "found": 0
     },
@@ -288,57 +264,72 @@
       "found": 0
     },
     {
-      "q": "Tenaris Confab OR Apolo Tubulars OR Expro Brazil December 2026",
+      "q": "Tenaris Confab OR Apolo Tubulars OR Expro Brasil dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Jereh Group news OR Kerui petroleum December 2026",
+      "q": "Jereh Group news December 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Inpasa OR TAG Transportadora Associada de Gás dezembro 2026",
+      "q": "Kerui petroleum OR Inpasa OR TAG Transportadora Associada de Gás dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "sonda terrestre workover contrato Bahia Sergipe RN dezembro 2026",
+      "q": "sonda terrestre workover contrato Bahia Sergipe Rio Grande do Norte dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "PetroReconcavo produção novembro 2026",
+      "q": "Shell Brasil OR onshore Sergipe Alagoas Bahia petróleo dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "eixos petróleo e gás notícias hoje",
       "ch": "site",
       "found": 1
     },
     {
-      "q": "Petrobras 11 dezembro 2026 plataforma poço",
+      "q": "petronoticias.com.br dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Brazil oil gas news December 12 2026",
+      "q": "tnpetroleo.com.br notícia dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Vaca Muerta YPF noticias 11 diciembre 2026",
+      "q": "Argentina petróleo noticias 12 diciembre 2026 Vista Pluspetrol Pan American",
       "ch": "site",
-      "found": 1
+      "found": 2
     },
     {
-      "q": "Ecopetrol noticias diciembre 2026 perforación",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Guyana Stabroek ExxonMobil news December 2026",
+      "q": "Vaca Muerta noticias 13 de diciembre 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "PDVSA Venezuela petróleo noticias diciembre 2026",
+      "q": "Ecopetrol noticias 13 diciembre 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Guyana oil news December 12 2026 ExxonMobil Stabroek",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Petroperú OR Petroecuador OR YPFB noticias diciembre 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "PDVSA Venezuela petróleo producción diciembre 2026",
       "ch": "site",
       "found": 0
     }
@@ -354,7 +345,7 @@
       "name": "PetroReconcavo",
       "url": "https://ri.petroreconcavo.com.br/",
       "status": "bloqueado",
-      "found": 1
+      "found": 0
     },
     {
       "name": "Brava Energia",
@@ -412,7 +403,7 @@
     },
     {
       "name": "Petrobras",
-      "url": "https://agencia.petrobras.com.br/listar-editoria",
+      "url": "https://agencia.petrobras.com.br/en/mais-recentes",
       "status": "ok",
       "found": 0
     },
