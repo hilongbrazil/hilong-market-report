@@ -1,7 +1,7 @@
 {
-  "run_at": "2026-12-14T12:15:45-03:00",
-  "searches": 12,
-  "new_items": 1,
+  "run_at": "2026-12-14T22:25:00-03:00",
+  "searches": 9,
+  "new_items": 2,
   "schedule": {
     "type": "times",
     "times": [
@@ -15,27 +15,24 @@
     "eixos",
     "PetroNotícias",
     "Agência Petrobras",
-    "Carmo Energy",
-    "PetroReconcavo",
-    "Brava Energia",
-    "Origem Energia",
-    "Mandacaru Energia",
-    "Seacrest Petróleo",
-    "PetroVictory",
-    "Alvopetro",
-    "Petroborn",
-    "Eneva",
-    "Vipetro",
-    "Petrobras",
-    "Equinor",
-    "Perenco",
-    "PRIO",
-    "TotalEnergies",
-    "Transpetro",
-    "ANP",
-    "sondas",
+    "SLB",
+    "Baker Hughes",
+    "Weatherford",
+    "Tenaris",
     "Expro",
-    "Baker Hughes"
+    "Confab",
+    "Apolo Tubulars",
+    "Jereh",
+    "Kerui",
+    "Inpasa",
+    "TAG",
+    "Argentina",
+    "Vaca Muerta",
+    "YPF",
+    "Ecopetrol",
+    "Guiana",
+    "Suriname",
+    "Colômbia"
   ],
   "queries": [
     {
@@ -59,42 +56,52 @@
       "found": 0
     },
     {
-      "q": "Site oficial: Agência Petrobras — não abriu",
+      "q": "Site oficial: Agência Petrobras (mais recentes) — não abriu",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "PetroReconcavo OR Brava Energia OR Carmo Energy OR Origem Energia notícia dezembro 2026",
+      "q": "clickpetroleoegas.com.br petróleo offshore Petrobras sonda",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Eneva OR Alvopetro OR PetroVictory OR Mandacaru OR Seacrest OR Petroborn OR Vipetro petróleo dezembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Petrobras notícia 13 dezembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "PRIO OR Equinor OR TotalEnergies OR Perenco OR Transpetro Brasil petróleo dezembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "ANP petróleo gás dezembro 2026 notícia",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "petróleo gás Brasil notícia 13 dezembro 2026 (Click, eixos, PetroNotícias, Agência Petrobras)",
+      "q": "eixos petróleo e gás notícias 14 dezembro 2026",
       "ch": "site",
       "found": 1
     },
     {
-      "q": "Petrobras sonda contrato poço dezembro 2026 (Click, eixos, PetroNotícias, Agência Petrobras)",
+      "q": "PetroNotícias contrato sonda Petrobras dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Agência Petrobras notícia 14 de dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "SLB OR Baker Hughes OR Weatherford Brazil contract December 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Tenaris Confab OR Apolo Tubulars OR Expro Brasil dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Jereh OR Kerui OR TAG Transportadora Associada de Gás OR Inpasa dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Vaca Muerta YPF Ecopetrol petróleo noticias 14 diciembre 2026",
+      "ch": "site",
+      "found": 1
+    },
+    {
+      "q": "Guyana OR Suriname OR Colombia oil drilling news December 14 2026",
       "ch": "site",
       "found": 0
     }
