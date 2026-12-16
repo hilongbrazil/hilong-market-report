@@ -1,6 +1,25 @@
 {
-  "updated_at": "2026-12-16T06:13:46-03:00",
+  "updated_at": "2026-12-16T06:55:32-03:00",
   "items": [
+    {
+      "id": "2026-12-15-slb-onesubsea-umbilicais-longtail",
+      "date": "2026-12-15",
+      "region": "SA",
+      "country": "GY",
+      "operator": "SLB",
+      "category": "contratos",
+      "environment": "offshore",
+      "relevance": 2,
+      "title_pt": "SLB OneSubsea fornecerá 55 km de umbilicais para o projeto Longtail, da ExxonMobil, na Guiana",
+      "title_en": "SLB OneSubsea to supply 55 km of umbilicals for ExxonMobil's Longtail project in Guyana",
+      "title_zh": "SLB OneSubsea将为ExxonMobil圭亚那Longtail项目供应55公里脐带缆",
+      "summary_pt": "A SLB OneSubsea conquistou contrato da ExxonMobil Guyana Limited para fornecer 55 quilômetros de sistemas de umbilicais ao desenvolvimento Longtail. É o sexto contrato consecutivo de umbilicais que a empresa recebe da operadora na Guiana.",
+      "summary_en": "SLB OneSubsea won a contract from ExxonMobil Guyana Limited to supply 55 kilometers of umbilical systems for the Longtail development. It is the sixth umbilical contract in a row the company has received from the operator in Guyana.",
+      "summary_zh": "SLB OneSubsea获得ExxonMobil Guyana Limited合同，将为Longtail开发项目供应总长55公里的脐带缆系统。这是该公司连续第六次从这家圭亚那作业者手中获得脐带缆合同。",
+      "source": "SLB",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538591074026438657/",
+      "via": "linkedin"
+    },
     {
       "id": "2026-12-15-navios-aliviadores-transpetro-knutsen",
       "date": "2026-12-15",
