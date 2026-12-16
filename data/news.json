@@ -1,6 +1,25 @@
 {
-  "updated_at": "2026-12-16T06:55:32-03:00",
+  "updated_at": "2026-12-16T12:16:44-03:00",
   "items": [
+    {
+      "id": "2026-12-16-superavit-petroleo-bruto-icomex",
+      "date": "2026-12-16",
+      "region": "BR",
+      "country": "BR",
+      "operator": "Setor",
+      "category": "mercado",
+      "environment": "geral",
+      "relevance": 1,
+      "title_pt": "Superávit do Brasil com petróleo bruto soma US$ 52,7 bi até novembro, ante US$ 34,6 bi em 2025, diz FGV",
+      "title_en": "Brazil's crude oil trade surplus reaches US$52.7 bn through November, up from US$34.6 bn in 2025, says FGV",
+      "title_zh": "FGV：巴西前11个月原油贸易顺差达527亿美元，高于上年同期的346亿美元",
+      "summary_pt": "O petróleo bruto liderou as exportações de novembro, com 22,5% do total, e deu saldo de US$ 7,2 bi no mês, segundo o Icomex da FGV. Os derivados tiveram déficit de US$ 9,5 bi no ano. As compras de plataformas responderam por 11% das importações de novembro.",
+      "summary_en": "Crude oil led November exports with 22.5% of the total and a US$7.2 bn surplus in the month, according to FGV's Icomex report. Refined products ran a US$9.5 bn deficit in the year to November. Platform purchases made up 11% of November imports.",
+      "summary_zh": "据FGV的Icomex报告，原油是11月巴西第一大出口商品，占出口总额的22.5%，当月顺差72亿美元。成品油前11个月逆差95亿美元。海上平台采购占11月进口额的11%。",
+      "source": "eixos",
+      "url": "https://eixos.com.br/petroleo-e-gas/petroleo-mantem-lideranca-e-superavit-chega-a-us-785-bi-ate-novembro-diz-icomex-da-fgv/",
+      "via": "site"
+    },
     {
       "id": "2026-12-15-slb-onesubsea-umbilicais-longtail",
       "date": "2026-12-15",
