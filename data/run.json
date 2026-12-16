@@ -1,6 +1,6 @@
 {
-  "run_at": "2026-12-15T12:16:00-03:00",
-  "searches": 18,
+  "run_at": "2026-12-15T22:16:48-03:00",
+  "searches": 17,
   "new_items": 2,
   "schedule": {
     "type": "times",
@@ -15,22 +15,26 @@
     "eixos",
     "PetroNotícias",
     "Agência Petrobras",
-    "PetroReconcavo",
-    "Brava Energia",
-    "Eneva",
-    "Origem Energia",
-    "Mandacaru Energia",
-    "Carmo Energy",
-    "Alvopetro",
-    "PetroVictory",
+    "SLB",
+    "Baker Hughes",
+    "Weatherford",
+    "Expro",
+    "Tenaris",
+    "Confab",
+    "Apolo Tubulars",
+    "Jereh",
+    "Kerui",
+    "TAG",
+    "Inpasa",
     "Petrobras",
-    "PRIO",
-    "Equinor",
-    "Perenco",
-    "TotalEnergies",
-    "Transpetro",
-    "ANP",
-    "sondas terrestres"
+    "Vaca Muerta",
+    "Ecopetrol",
+    "Petroecuador",
+    "YPFB",
+    "PDVSA",
+    "Guiana",
+    "Suriname",
+    "Peru"
   ],
   "queries": [
     {
@@ -44,12 +48,12 @@
       "found": 0
     },
     {
-      "q": "Site oficial: eixos (Petróleo e Gás) — não abriu",
+      "q": "Site oficial: Agência Petrobras — não abriu",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Site oficial: eixos (Gás Natural) — não abriu",
+      "q": "Site oficial: eixos (Petróleo e Gás) — não abriu",
       "ch": "site",
       "found": 0
     },
@@ -59,69 +63,64 @@
       "found": 0
     },
     {
-      "q": "Site oficial: Agência Petrobras — não abriu",
+      "q": "SLB Baker Hughes Weatherford Expro contrato Brasil dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "PetroReconcavo Brava Energia Eneva fato relevante 15 dezembro 2026",
+      "q": "Tenaris Confab Apolo Tubulars OCTG tubos Brasil notícias dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Origem Energia Mandacaru Energia Carmo Energy Alvopetro Petro-Victory dezembro 2026 poços campo terrestre",
+      "q": "Jereh Kerui Brazil South America drilling rig contract December 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Petrobras contrato sondas poço produção 15/12/2026",
+      "q": "TAG Transportadora Associada de Gás Inpasa notícia 15 dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "PRIO Equinor Perenco TotalEnergies Transpetro Brasil notícias 14 dezembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "ANP diretoria decisão petróleo gás oferta permanente leilão dezembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "sonda terrestre workover perfuração onshore Bahia Sergipe Rio Grande do Norte dezembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "petróleo gás notícias 15 de dezembro de 2026 (eixos)",
+      "q": "petróleo perforación pozos Vaca Muerta Ecopetrol Petroecuador YPFB PDVSA 15 de diciembre de 2026",
       "ch": "site",
       "found": 1
     },
     {
-      "q": "petróleo offshore sonda dezembro 2026 (Click Petróleo e Gás)",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "petróleo contrato sonda poço 15 dezembro 2026 (PetroNotícias)",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Petrobras informa dezembro 2026 (Agência Petrobras)",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Brazil oil gas news December 15 2026 Petrobras Brava Eneva PRIO",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "óleo e gás poços produção contrato anúncio 15/12/2026 (Cenário Energia, Agência iNFRA e outros)",
+      "q": "petróleo e gás notícias 15 dezembro 2026 (Click Petróleo e Gás)",
       "ch": "site",
       "found": 1
+    },
+    {
+      "q": "setor offshore sonda poço FPSO contrato dezembro 2026 (Click Petróleo e Gás)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "petróleo e gás 15 de dezembro de 2026 (eixos)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Petrobras contrato sonda poços dezembro 2026 (PetroNotícias)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Petrobras informa 15 dezembro 2026 (Agência Petrobras)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Guyana Suriname Colombia Ecopetrol Peru Bolivia Venezuela oil drilling news December 15 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "campo terrestre sonda workover produção óleo e gás Brasil anuncia 15/12/2026",
+      "ch": "site",
+      "found": 0
     }
   ],
   "sites": [
