@@ -39,3 +39,9 @@ Fila de aprovação, pipeline e mapa: hilong.hilongbrazil.com → Corporate and 
 - `build_china.py` recebe `"team": "marketing" | "trade"` e `cadeia` em cada item. Os botões usam links com `email` = `marketing` ou `trade`.
 - "Interested": a tarefa de hora em hora envia ao time os documentos técnicos e a PPU (`build_email.py`) e grava `docs_mkt_em` / `docs_trade_em`. "Not interested": sai da lista daquele time (`descartada_mkt` / `descartada_trade`).
 - A aprovação do Marcio no Centro continua valendo só para o pipeline.
+
+## Zips internos, revisão do pacote e dois e-mails (16/12/2026)
+
+- O edital pode trazer um .zip dentro de outro (ex.: `Anexo 2 N-215_Rev. A.zip` no Adendo A). O `fetch_opp.py` não abre esses zips internos: a tarefa de hora em hora os abre em `extracted/_zip_interno/` e anexa os documentos técnicos que se aplicam aos itens (ex.: a norma N-215 e só o modelo do material comprado). Vão os arquivos soltos, não o .zip.
+- Sempre que houver só um documento técnico para anexar (ou nenhum), o e-mail não sai sem a revisão do pacote inteiro: todos os arquivos, inclusive os dos zips internos, comparados com os documentos citados no edital, na minuta e nas notas dos itens, mais os critérios técnicos de habilitação.
+- Anexos acima de 20 MB: dois e-mails, "(1/2)" e "(2/2)", com chaves `li-marcitao-docs-<time>-<numero>` e `li-marcitao-docs-<time>-<numero>-p2`. O campo de controle do time só é gravado depois dos dois.
