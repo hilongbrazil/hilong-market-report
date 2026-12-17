@@ -1,7 +1,7 @@
 {
-  "run_at": "2026-12-16T12:16:44-03:00",
-  "searches": 18,
-  "new_items": 1,
+  "run_at": "2026-12-16T22:17:43-03:00",
+  "searches": 17,
+  "new_items": 6,
   "schedule": {
     "type": "times",
     "times": [
@@ -15,22 +15,27 @@
     "eixos",
     "PetroNotícias",
     "Agência Petrobras",
-    "PetroReconcavo",
-    "Brava Energia",
-    "Origem Energia",
-    "Alvopetro",
-    "Eneva",
-    "Mandacaru Energia",
-    "PetroVictory",
-    "Carmo Energy",
+    "SLB",
+    "Baker Hughes",
+    "Weatherford",
+    "Expro",
+    "Tenaris",
+    "Confab",
+    "Apolo Tubulars",
+    "Jereh",
+    "Kerui",
+    "TAG",
     "Petrobras",
-    "PRIO",
-    "Equinor",
-    "TotalEnergies",
-    "Transpetro",
-    "Perenco",
     "ANP",
-    "sondas terrestres"
+    "YPF",
+    "Vista",
+    "Ecopetrol",
+    "Petroecuador",
+    "YPFB",
+    "Petroperú",
+    "PDVSA",
+    "Guiana",
+    "Suriname"
   ],
   "queries": [
     {
@@ -40,11 +45,6 @@
     },
     {
       "q": "Site oficial: Click Petróleo e Gás (categoria Setor Offshore) — não abriu",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Site oficial: eixos (Petróleo e Gás)",
       "ch": "site",
       "found": 0
     },
@@ -59,67 +59,67 @@
       "found": 0
     },
     {
-      "q": "PetroReconcavo Brava Energia Origem Energia Alvopetro notícias 16 dezembro 2026 poços produção",
+      "q": "clickpetroleoegas petróleo offshore Petrobras 16 de dezembro de 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "ANP petróleo gás 16 de dezembro de 2026 diretoria aprova",
+      "q": "PetroNotícias Agência Petrobras contrato sonda poço 16/12/2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Petrobras contrato sonda poço 16/12/2026",
+      "q": "SLB Baker Hughes Weatherford Expro Brazil contract December 16 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "petróleo e gás notícias 16 de dezembro de 2026 (eixos)",
+      "q": "Tenaris Confab Apolo Tubulars Brasil tubos OCTG dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Jereh Kerui Brazil OR Argentina OR Venezuela drilling rig contract December 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "TAG Transportadora Associada de Gás gasoduto dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Vaca Muerta YPF Vista perforación pozos 16 de diciembre de 2026",
       "ch": "site",
       "found": 1
     },
     {
-      "q": "petróleo offshore sonda poço plataforma dezembro 2026 (Click Petróleo e Gás)",
+      "q": "Ecopetrol Petroecuador YPFB Petroperú PDVSA petróleo noticias 16 diciembre 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "petróleo contrato poço produção 16 dezembro 2026 (PetroNotícias, Agência Petrobras, TN Petróleo)",
+      "q": "eixos petróleo e gás notícias hoje Petrobras ANP 16 dezembro 2026",
+      "ch": "site",
+      "found": 5
+    },
+    {
+      "q": "Site oficial: eixos (Petróleo e Gás)",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Eneva Origem Energia Mandacaru Petro-Victory Carmo Energy campo terrestre gás dezembro 2026",
+      "q": "petróleo e gás offshore sonda plataforma Petrobras dezembro de 2026 (clickpetroleoegas.com.br)",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "PRIO Equinor TotalEnergies Transpetro Perenco Brasil 15 dezembro 2026 petróleo",
+      "q": "Petrobras contrato produção poço sonda dezembro 2026 (PetroNotícias, Agência Petrobras, Agência iNFRA, Brazil Energy Insight)",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Brazil oil gas news December 16 2026 Petrobras offshore contract rig",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "sonda terrestre workover perfuração onshore Bahia Sergipe Rio Grande do Norte Alagoas notícia 15 16 dezembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "petróleo Petrobras ANP PRIO Eneva anúncio 16/12/2026 (Agência iNFRA, Cenário Energia e outros)",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "petróleo campo poços produção Petrobras esta quarta-feira 16 dezembro Click Petróleo e Gás óleo e gás",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Site oficial: eixos (Gás Natural)",
+      "q": "Guyana Suriname Venezuela Colombia oil drilling rig news December 16 2026",
       "ch": "site",
       "found": 0
     }
