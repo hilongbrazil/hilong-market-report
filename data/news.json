@@ -1,6 +1,25 @@
 {
-  "updated_at": "2026-12-17T12:18:29-03:00",
+  "updated_at": "2026-12-17T16:49:25-03:00",
   "items": [
+    {
+      "id": "2026-12-17-anp-diretoria-gas-release-garantias",
+      "date": "2026-12-17",
+      "region": "BR",
+      "country": "BR",
+      "operator": "ANP",
+      "category": "regulatorio",
+      "environment": "geral",
+      "relevance": 3,
+      "title_pt": "ANP vota na sexta (18/12) a resolução do Gas Release e novas regras de garantias para descomissionamento",
+      "title_en": "ANP board to vote on December 18 on the Gas Release program and updated decommissioning guarantees",
+      "title_zh": "ANP董事会将于12月18日审议Gas Release天然气释放计划及弃置担保新规",
+      "summary_pt": "A diretoria da ANP se reúne em 18/12, às 9h, com transmissão pelo YouTube. Estão na pauta a resolução que cria o programa Gas Release, a atualização das garantias financeiras para descomissionamento de instalações e a revisão tarifária do transporte de gás natural.",
+      "summary_en": "The ANP board meets on December 18 at 9 a.m., streamed on YouTube. The agenda includes the resolution creating the Gas Release program, an update to financial guarantees for decommissioning facilities and the tariff review for natural gas transportation.",
+      "summary_zh": "ANP董事会将于12月18日上午9时开会，并通过YouTube直播。议程包括设立Gas Release天然气释放计划的决议、更新设施弃置的财务担保规定，以及天然气管输费率复核。",
+      "source": "ANP",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539358778740109312/",
+      "via": "linkedin"
+    },
     {
       "id": "2026-12-17-fitch-rebaixa-tag-nts",
       "date": "2026-12-17",
