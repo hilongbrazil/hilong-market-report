@@ -1,7 +1,7 @@
 {
-  "run_at": "2026-12-17T12:18:29-03:00",
-  "searches": 49,
-  "new_items": 4,
+  "run_at": "2026-12-17T22:16:22-03:00",
+  "searches": 12,
+  "new_items": 1,
   "schedule": {
     "type": "times",
     "times": [
@@ -15,24 +15,25 @@
     "eixos",
     "PetroNotícias",
     "Agência Petrobras",
-    "Carmo Energy",
-    "PetroReconcavo",
-    "Brava Energia",
-    "Origem Energia",
-    "Mandacaru Energia",
-    "PetroVictory",
-    "Alvopetro",
-    "Petroborn",
-    "Eneva",
-    "Vipetro",
-    "Petrobras",
-    "Equinor",
-    "Perenco",
-    "PRIO",
-    "TotalEnergies",
-    "Transpetro",
-    "ANP",
-    "PPSA"
+    "SLB",
+    "Baker Hughes",
+    "Weatherford",
+    "Tenaris",
+    "Expro",
+    "Confab",
+    "Apolo Tubulars",
+    "Jereh",
+    "Kerui",
+    "Inpasa",
+    "TAG",
+    "PPSA",
+    "Argentina",
+    "Vaca Muerta",
+    "YPF",
+    "Colômbia",
+    "Ecopetrol",
+    "Guiana",
+    "Peru"
   ],
   "queries": [
     {
@@ -46,239 +47,79 @@
       "found": 0
     },
     {
-      "q": "Site oficial: PetroNotícias — não abriu",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Site oficial: Agência Petrobras — não abriu",
-      "ch": "site",
-      "found": 0
-    },
-    {
       "q": "Site oficial: eixos (Petróleo e Gás) — não abriu",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Site oficial: eixos (Gás Natural) — não abriu",
+      "q": "Site oficial: PetroNotícias — não abriu",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Click Petróleo e Gás Petrobras sonda plataforma offshore notícia 17 dezembro 2026 (clickpetroleoegas.com.br)",
+      "q": "Site oficial: Agência Petrobras (mais recentes)",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "eixos petróleo e gás 17 de dezembro de 2026 leilão PPSA resultado Búzios Bacalhau",
+      "q": "SLB OR \"Baker Hughes\" OR Weatherford Brazil contract December 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Petrobras anuncia contrato poço produção 17 dezembro 2026",
+      "q": "Tenaris OR Confab OR Expro Brasil contrato dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "PetroReconcavo OR Brava Energia OR Eneva fato relevante comunicado ao mercado dezembro 2026",
+      "q": "Jereh OR Kerui OR \"Apolo Tubulars\" OR Inpasa OR \"Transportadora Associada de Gás\" notícia dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Carmo Energy OR Origem Energia OR Mandacaru Energia OR Alvopetro OR PetroVictory OR Petroborn OR Vipetro campo terrestre poços dezembro 2026",
+      "q": "Vaca Muerta YPF Ecopetrol Guyana petróleo 17 diciembre 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "ANP diretoria aprova petróleo gás 17/12/2026",
+      "q": "clickpetroleoegas.com.br petróleo Petrobras offshore 17 de dezembro de 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "PRIO OR Equinor OR Perenco OR TotalEnergies OR Transpetro Brasil campo produção notícia 16 dezembro 2026",
+      "q": "eixos petróleo e gás notícias 17 dezembro 2026 PPSA leilão resultado",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "petróleo e gás notícia hoje 17/12/2026 leilão PPSA vencedores 12º leilão spot (eixos, Agência iNFRA, PPSA)",
+      "q": "petronoticias.com.br Petrobras contrato dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Agência Petrobras notícia 17/12/2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "\"12º leilão\" PPSA petróleo vencedores Búzios Bacalhau",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Click Petróleo e Gás setor offshore plataforma FPSO sonda notícia dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Weatherford OR \"Baker Hughes\" OR SLB Latin America Argentina Guyana award December 16 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "YPF Vista Pluspetrol Ecopetrol Petroperú anuncio 16 de diciembre 2026 perforación pozos",
       "ch": "site",
       "found": 1
-    },
-    {
-      "q": "PetroNotícias 17 dezembro 2026 Petrobras contrato licitação sonda (petronoticias.com.br, tnpetroleo.com.br)",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Agência Petrobras dezembro 2026 produção poço descoberta contratação (agencia.petrobras.com.br)",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "campo terrestre poço gás Bahia Sergipe Rio Grande do Norte PetroReconcavo Eneva Origem dezembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "petróleo Petrobras ANP quinta-feira 17 de dezembro de 2026",
-      "ch": "site",
-      "found": 2
-    },
-    {
-      "q": "LinkedIn: Carmo Energy",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: PetroReconcavo",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Brava Energia",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Origem Energia",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Mandacaru Energia",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Seacrest Petróleo",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: PetroVictory",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Alvopetro",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Alvopetro Energy Ltd",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Petroborn",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Eneva",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Vipetro",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Petrobras",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Equinor",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Perenco",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: PRIO",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: TotalEnergies",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Transpetro",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: ANP",
-      "ch": "linkedin",
-      "found": 1
-    },
-    {
-      "q": "LinkedIn: SLB",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Baker Hughes",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Weatherford",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Tenaris",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Expro",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Confab",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Apolo Tubulars",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Jereh",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Kerui",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Kerui (Brasil)",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Inpasa",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: TAG",
-      "ch": "linkedin",
-      "found": 0
     }
   ],
   "sites": [

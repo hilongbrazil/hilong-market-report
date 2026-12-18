@@ -1,6 +1,25 @@
 {
-  "updated_at": "2026-12-17T16:49:25-03:00",
+  "updated_at": "2026-12-17T22:16:22-03:00",
   "items": [
+    {
+      "id": "2026-12-17-ecopetrol-plano-2027",
+      "date": "2026-12-17",
+      "region": "SA",
+      "country": "CO",
+      "operator": "Ecopetrol",
+      "category": "investimentos",
+      "environment": "geral",
+      "relevance": 2,
+      "title_pt": "Ecopetrol prevê investir até US$ 7,4 bi em 2027 e perfurar seu primeiro poço não convencional na Colômbia",
+      "title_en": "Ecopetrol plans up to US$ 7.4 bn of 2027 investment and its first unconventional well in Colombia",
+      "title_zh": "Ecopetrol 计划 2027 年投资最多 74 亿美元，并在哥伦比亚钻探首口非常规井",
+      "summary_pt": "O plano de 2027 prevê US$ 6,6 a 7,4 bi de investimento, cerca de US$ 4 bi em E&P, 390 a 420 poços de desenvolvimento (parte nos EUA e no Brasil) e produção de 720 a 730 mil boe/d; o primeiro poço exploratório não convencional está previsto para o 4º trimestre.",
+      "summary_en": "The 2027 plan sets US$ 6.6-7.4 bn of investment, about US$ 4 bn for E&P, 390-420 development wells (some in the US and Brazil) and output of 720,000-730,000 boe/d; the first unconventional exploration well is planned for Q4 2027.",
+      "summary_zh": "2027 年计划投资 66 亿至 74 亿美元，其中勘探开发约 40 亿美元，钻 390 至 420 口开发井（部分位于美国和巴西），产量目标 72 万至 73 万桶油当量/日；首口非常规探井计划于 2027 年第四季度钻探。",
+      "source": "El Heraldo",
+      "url": "https://www.elheraldo.co/economia/2026/12/17/ecopetrol-invertira-hasta-us7400-millones-en-2027-y-proyecta-perforar-primer-pozo-no-convencional/",
+      "via": "site"
+    },
     {
       "id": "2026-12-17-anp-diretoria-gas-release-garantias",
       "date": "2026-12-17",
