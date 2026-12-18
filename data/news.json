@@ -1,6 +1,25 @@
 {
-  "updated_at": "2026-12-18T06:19:01-03:00",
+  "updated_at": "2026-12-18T09:45:14-03:00",
   "items": [
+    {
+      "id": "2026-12-17-tenaris-pae-casing-while-drilling-golfo-san-jorge",
+      "date": "2026-12-17",
+      "region": "SA",
+      "country": "AR",
+      "operator": "Tenaris",
+      "category": "perfuracao",
+      "environment": "onshore",
+      "relevance": 2,
+      "title_pt": "Tenaris e PAE acumulam 600 poços com revestimento durante a perfuração no Golfo San Jorge",
+      "title_en": "Tenaris and PAE draw lessons from 600 casing-while-drilling wells in Argentina's San Jorge Gulf Basin",
+      "title_zh": "Tenaris与PAE在阿根廷San Jorge湾盆地累计完成600口套管钻井",
+      "summary_pt": "A Tenaris informou que vem ampliando, com a Pan American Energy, as operações de revestimento durante a perfuração (casing while drilling) na Bacia do Golfo San Jorge, na Argentina. A experiência de 600 poços, com a solução CaDIS, foi apresentada em conferência da SPE/IADC.",
+      "summary_en": "Tenaris said it has been expanding casing-while-drilling operations with Pan American Energy in Argentina's San Jorge Gulf Basin. Lessons from 600 wells using its CaDIS solution were presented at an SPE/IADC drilling technology conference.",
+      "summary_zh": "Tenaris表示，正与Pan American Energy在阿根廷San Jorge湾盆地扩大套管钻井（casing while drilling）作业。采用其CaDIS方案的600口井的经验已在SPE/IADC钻井技术会议上发布，旨在提升作业效率和井筒完整性。",
+      "source": "Tenaris",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539442304994988032/",
+      "via": "linkedin"
+    },
     {
       "id": "2026-12-17-ppsa-gas-uniao-outubro",
       "date": "2026-12-17",
