@@ -2,7 +2,9 @@
 Uso:
   LM_KEY=<chave> python3 lm_db.py fila                 -> imprime a fila (JSON) de hl_bd_oportunidades
   LM_KEY=<chave> python3 lm_db.py salvar dados.json    -> grava/atualiza uma oportunidade (ou uma lista delas)
-  LM_KEY=<chave> python3 lm_db.py decidir <num> aprovar|recusar  -> registra a decisão do Marcio vinda por resposta de e-mail
+  LM_KEY=<chave> python3 lm_db.py decidir <num> aprovar|recusar <e-mail do remetente>
+                                                       -> registra a decisão vinda por resposta de e-mail, com o aprovador
+                                                       (só marcio.vianna@hilonggroup.com ou likewei@hilonggroup.com; o banco confere)
                                                        (só muda oportunidades pendentes; imprime o status final)
   LM_KEY=<chave> python3 lm_db.py links pedidos.json    -> links dos botões das listas diárias
                                                        (lista [{num, email: "marketing"|"trade", pessoa: "Marketing"|"Trade",
@@ -18,7 +20,7 @@ ref_resumo ("AAAA-MM-DD#n": número da oportunidade no e-mail-resumo do dia), i1
 cadeia (upstream|midstream|downstream), ppu_arquivos (lista de nomes), lista_mkt_em / lista_trade_em (data do primeiro envio
 na lista diária do Marketing / do Trade), docs_mkt_em / docs_trade_em (data do envio dos documentos técnicos e da PPU ao time
 que clicou "Interested"), china_enviado_em (antigo: primeiro envio na lista única da China) e i18n_pipeline ({"en": {"n": ...}, "zh": {"n": ...}}: tradução da observação no pipeline).
-O status (pending/approved/rejected) só muda pelo Centro."""
+O status (pending/approved/rejected) e o aprovador (decidido_por, decidido_nome, decidido_em) só mudam pela aprovação no Centro ou por decidir."""
 import json, os, subprocess, sys
 
 URL = "https://wmekochxazvxcghykcgg.supabase.co/rest/v1/rpc/"
@@ -47,8 +49,8 @@ def main():
         data = json.load(open(sys.argv[2], encoding="utf-8"))
         for item in (data if isinstance(data, list) else [data]):
             print("ok", call("hl_lm_salvar", {"p_chave": key, "p": item}))
-    elif cmd == "decidir" and len(sys.argv) == 4 and sys.argv[3] in ("aprovar", "recusar"):
-        print(sys.argv[2], call("hl_lm_decidir", {"p_chave": key, "p_num": sys.argv[2], "p_aprovar": sys.argv[3] == "aprovar"}))
+    elif cmd == "decidir" and len(sys.argv) == 5 and sys.argv[3] in ("aprovar", "recusar"):
+        print(sys.argv[2], call("hl_lm_decidir", {"p_chave": key, "p_num": sys.argv[2], "p_aprovar": sys.argv[3] == "aprovar", "p_quem": sys.argv[4]}))
     elif cmd == "links":
         print(json.dumps(call("hl_lm_links", {"p_chave": key, "p": json.load(open(sys.argv[2], encoding="utf-8"))}), ensure_ascii=False, indent=1))
     elif cmd == "interesses":

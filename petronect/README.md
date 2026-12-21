@@ -16,8 +16,8 @@ Fila de aprovação, pipeline e mapa: hilong.hilongbrazil.com → Corporate and 
 
 - O e-mail-resumo numera as oportunidades (`n` = 1, 2, 3… em cada item de `opps`, na ordem do prazo) e sai com `replyTo` = `hilongbrazil@gmail.com`.
 - A varredura grava em cada oportunidade `ref_resumo` = `"AAAA-MM-DD#n"` (data do resumo e número no resumo).
-- O Marcio responde, por exemplo, "aprovo 1 e 3, recuso 2", "aprovo todas" ou "ok, de acordo" (= aprovar todas daquele resumo). Também vale o número Petronect.
-- A tarefa de hora em hora lê no Gmail hilongbrazil as respostas novas (só de `marcio.vianna@hilonggroup.com`, assunto com "Petronect"), registra cada decisão com `lm_db.py decidir <num> aprovar|recusar`, marca a conversa com o marcador `LM-processado` e confirma por e-mail o que aplicou. Resposta ambígua não é aplicada: ele recebe um aviso.
+- O Marcio ou o Li Kewei responde, por exemplo, "aprovo 1 e 3, recuso 2", "aprovo todas" ou "ok, de acordo" (= aprovar todas daquele resumo). Também vale o número Petronect.
+- A tarefa de hora em hora lê no Gmail hilongbrazil as respostas novas (só de `marcio.vianna@hilonggroup.com` ou `likewei@hilonggroup.com`, assunto com "Petronect"), registra cada decisão com `lm_db.py decidir <num> aprovar|recusar <e-mail do remetente>`, marca a conversa com o marcador `LM-processado` e confirma por e-mail o que aplicou. Resposta ambígua não é aplicada: ele recebe um aviso.
 - `decidir` só muda oportunidades pendentes. A aprovação pelo Centro continua valendo; o Centro mostra "por resposta de e-mail" nas decididas assim.
 - Banco: `supabase/07_aprovacao_email.sql` (repositório hilong-center): `hl_lm_decidir`, colunas `ref_resumo` e `decidido_via`.
 
@@ -38,10 +38,18 @@ Fila de aprovação, pipeline e mapa: hilong.hilongbrazil.com → Corporate and 
 - A lista diária é dividida primeiro por tipo: **Serviços → Marketing** (chenjuqing, tandunxiang) e **Produtos → Trade** (songguangqiang, lilianwei, zhuzhiming, wangbeichen), sempre com Marcio Vianna e Li Kewei em cópia. Serviço + produto vai nas duas. Dentro de cada lista: Upstream, Midstream, Downstream.
 - `build_china.py` recebe `"team": "marketing" | "trade"` e `cadeia` em cada item. Os botões usam links com `email` = `marketing` ou `trade`.
 - "Interested": a tarefa de hora em hora envia ao time os documentos técnicos e a PPU (`build_email.py`) e grava `docs_mkt_em` / `docs_trade_em`. "Not interested": sai da lista daquele time (`descartada_mkt` / `descartada_trade`).
-- A aprovação do Marcio no Centro continua valendo só para o pipeline.
+- A aprovação no Centro (ou por e-mail) segue o mesmo fluxo do clique: os documentos vão ao time do tipo da oportunidade (desde 25/11/2026).
 
 ## Zips internos, revisão do pacote e dois e-mails (16/12/2026)
 
 - O edital pode trazer um .zip dentro de outro (ex.: `Anexo 2 N-215_Rev. A.zip` no Adendo A). O `fetch_opp.py` não abre esses zips internos: a tarefa de hora em hora os abre em `extracted/_zip_interno/` e anexa os documentos técnicos que se aplicam aos itens (ex.: a norma N-215 e só o modelo do material comprado). Vão os arquivos soltos, não o .zip.
 - Sempre que houver só um documento técnico para anexar (ou nenhum), o e-mail não sai sem a revisão do pacote inteiro: todos os arquivos, inclusive os dos zips internos, comparados com os documentos citados no edital, na minuta e nas notas dos itens, mais os critérios técnicos de habilitação.
 - Anexos acima de 20 MB: dois e-mails, "(1/2)" e "(2/2)", com chaves `li-marcitao-docs-<time>-<numero>` e `li-marcitao-docs-<time>-<numero>-p2`. O campo de controle do time só é gravado depois dos dois.
+
+## Quem aprovou (desde 21/12/2026)
+
+- Aprovadores: **Marcio Vianna** ou **Li Kewei**. Basta um; vale a primeira decisão. O nome sai do login no Centro ou do remetente da resposta de e-mail, nunca de uma suposição. Banco: `supabase/16_aprovador.sql` (hilong-center), campos `decidido_por`, `decidido_nome`, `decidido_em` na fila.
+- `build_email.py` exige o objeto `decision` = {`status`, `decidido_nome`, `decidido_por`, `decidido_em`} copiado da fila, mais `requested_by` (`marketing`|`trade`) quando o envio saiu por clique "Interested". Ele escreve no topo, em inglês e chinês: "APPROVED BY Li Kewei, General Manager · 21 Dec 2026", "MANAGEMENT APPROVAL PENDING" (clique ainda sem aprovação) ou "NOT PURSUING" (clique em oportunidade recusada). Sem `decision` o script para com erro. Aprovação antiga, sem nome gravado, sai como "Hilong Brazil management".
+- Time que já tinha recebido os documentos por clique recebe, quando a aprovação sai, só um aviso curto com o nome do aprovador, sem anexos.
+- `build_digest.py digest.json out.html out.txt en` monta o mesmo resumo para o Li Kewei, em inglês com objeto e resumo também em chinês (usa `date` "DD/MM/AAAA" e, em cada opp, `en` e `zh` = {title, summary, view}). Imprime o assunto.
+- Aviso de prazo da proposta alterado: sempre para Marcio Vianna **e** Li Kewei, tanto na varredura das 19h50 quanto quando a mudança aparece na tarefa de hora em hora.

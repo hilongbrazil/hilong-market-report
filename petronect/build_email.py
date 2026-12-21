@@ -1,6 +1,7 @@
 """Builds the Hilong Petrobras-opportunity email (HTML + plain text) from a data dict.
 Mirrors the Figma template 'Hilong – Petrobras Opportunity Email Template' (file jtgMaB26vle6i51mMs7JHP)."""
 import json, html, sys
+from datetime import datetime, timedelta, timezone
 
 NAVY, ORANGE, INK, MUTED, LINE, TILE, BG, AMBER = "#0B2545", "#E8711A", "#1F2A37", "#5A6B7F", "#E2E8F0", "#EEF2F7", "#F3F5F8", "#FFF4E8"
 FONT = "Inter,'Segoe UI',Helvetica,Arial,sans-serif"
@@ -21,6 +22,49 @@ T = {  # títulos das seções
            "ppu_yes": "已附 PPU：投标时必须填写并提交该 PPU。",
            "ppu_no": "本招标无 PPU：价格必须直接在 Petronect 系统中填报。"},
 }
+
+
+# quem decide: cargos para o e-mail (o nome vem do banco: decidido_nome)
+CARGO = {"marcio.vianna@hilonggroup.com": ("Strategic Manager", "战略经理"), "likewei@hilonggroup.com": ("General Manager", "总经理")}
+TEAM = {"marketing": ("Marketing team", "市场团队"), "trade": ("Trade team", "贸易团队")}
+
+
+def decision(d, lang):
+    """Linha do aprovador, a partir de d["decision"] = {status, decidido_nome, decidido_por, decidido_em (da fila), requested_by}.
+    Devolve (rótulo, texto, aprovada?). O nome nunca é suposto: sem registro, diz só "Hilong Brazil management"."""
+    k = d.get("decision") or {}
+    st, i = k.get("status"), 0 if lang == "en" else 1
+    team = TEAM[k["requested_by"]][i] if k.get("requested_by") else ""
+    if st not in ("approved", "rejected", "pending") or (st != "approved" and not team):
+        sys.exit('ERRO: falta "decision" (status da fila e, quando a aprovação não saiu, requested_by)')
+    if st == "pending":
+        return (("MANAGEMENT APPROVAL PENDING", f"Requested by the {team}. Approvers: Marcio Vianna or Li Kewei.", False) if lang == "en"
+                else ("待管理层审批", f"由{team}申请资料。审批人：Marcio Vianna 或 Li Kewei。", False))
+    when = ""
+    if k.get("decidido_em"):
+        t = datetime.fromisoformat(k["decidido_em"].replace("Z", "+00:00"))
+        t = (t if t.tzinfo else t.replace(tzinfo=timezone.utc)).astimezone(timezone(timedelta(hours=-3)))   # Brasília
+        when = f"{t.day} {t:%b} {t.year}" if lang == "en" else f"{t.year}年{t.month}月{t.day}日"
+    nome, cargo = k.get("decidido_nome"), CARGO.get((k.get("decidido_por") or "").lower())
+    if lang == "en":
+        who = (nome + (f", {cargo[0]}" if cargo else "")) if nome else "Hilong Brazil management"
+    else:
+        who = (nome + (f"（{cargo[1]}）" if cargo else "")) if nome else "海隆巴西管理层"
+    txt = " · ".join(x for x in (who, when) if x)
+    if team:
+        txt += f". Documents requested by the {team}." if lang == "en" else f"。资料由{team}申请。"
+    lab = {"approved": ("APPROVED BY", "批准人"), "rejected": ("NOT PURSUING – DECISION BY", "决定不参与，决定人")}[st][i]
+    return lab, txt, st == "approved"
+
+
+def decision_block(d, lang):
+    lab, txt, ok = decision(d, lang)
+    bg, bar, fg = ("#E7F6EC", "#1E7B3C", "#1E7B3C") if ok else (AMBER, ORANGE, ORANGE)
+    return (f'<tr><td style="padding-bottom:16px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>'
+            f'<td style="background:{bg};border-left:4px solid {bar};border-radius:6px;padding:11px 14px;">'
+            f'<div style="font-family:{FONT};font-size:10px;font-weight:700;letter-spacing:.8px;color:{fg};">{e(lab)}</div>'
+            f'<div style="font-family:{FONT};font-size:15px;line-height:21px;font-weight:700;color:{NAVY};padding-top:2px;">{e(txt)}</div>'
+            f'</td></tr></table></td></tr>')
 
 
 def chips(d, lang):
@@ -103,6 +147,7 @@ def body(c, d, lang):
         for n, desc in c["attachments"])
     return f"""<tr><td style="padding:26px 32px 30px 32px;">
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+    {decision_block(d, lang)}
     {chips(d, lang)}
     <tr><td><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>{tiles}</tr></table></td></tr>
     {section_title(t['sum'])}
@@ -180,6 +225,8 @@ def text_part(c, d, lang):
     if d.get("tipo") in TIPO: cl.append(f"{t['type']}: {TIPO[d['tipo']][i]}")
     if d.get("ambiente") in AMB: cl.append(f"{t['env']}: {AMB[d['ambiente']][i]}")
     if "ppu" in d: cl.append(f"{t['ppu']}: {t['yes'] if d['ppu'] else t['no']}")
+    lab, txt, _ = decision(d, lang)
+    out += [f"{lab}: {txt}", ""]
     if cl: out += [" | ".join(cl), ""]
     if "ppu" in d: out += [t["ppu_yes"] if d["ppu"] else t["ppu_no"], ""]
     out += [" | ".join(f"{l}: {v} ({s})" for l, v, s in c["facts"]), "", t["sum"], c["summary"], "", t["view"], c["hilong_view"], "", t["scope"]]
