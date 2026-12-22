@@ -1,6 +1,25 @@
 {
-  "updated_at": "2026-12-22T06:27:02-03:00",
+  "updated_at": "2026-12-22T12:16:12-03:00",
   "items": [
+    {
+      "id": "2026-12-22-eneva-fidc-parnaiba-ii",
+      "date": "2026-12-22",
+      "region": "BR",
+      "country": "BR",
+      "operator": "Eneva",
+      "category": "outros",
+      "environment": "geral",
+      "relevance": 3,
+      "title_en": "Eneva raises up to R$ 1.285 bn by selling Parnaíba II power-plant receivables to FIDC funds",
+      "title_pt": "Eneva levanta até R$ 1,285 bi com a cessão de recebíveis da térmica Parnaíba II a FIDCs",
+      "title_zh": "Eneva向FIDC基金出售Parnaíba II热电厂应收账款，募资最高12.85亿雷亚尔",
+      "summary_en": "On December 18, Eneva closed the sale to FIDC funds of part of the fixed revenue of its Parnaíba II gas-fired plant, at DI + 0.71% a year, for net proceeds of up to R$ 1.285 bn. Only instalments due from January 2029 to April 2036 were sold; with an August deal for Porto de Sergipe I, the total may reach R$ 4.285 bn.",
+      "summary_pt": "Em 18/12, a Eneva concluiu a cessão a FIDCs de parte da receita fixa da térmica a gás Parnaíba II, a DI + 0,71% ao ano, com recursos líquidos de até R$ 1,285 bilhão. Só foram cedidas parcelas de janeiro de 2029 a abril de 2036; com a operação de agosto da Porto de Sergipe I, o total pode chegar a R$ 4,285 bilhões.",
+      "summary_zh": "12月18日，Eneva完成向FIDC基金转让Parnaíba II燃气电厂部分固定收入，利率为DI+0.71%/年，净募资最高12.85亿雷亚尔。转让仅涉及2029年1月至2036年4月到期的款项；加上8月Porto de Sergipe I的交易，总额最高可达42.85亿雷亚尔。",
+      "source": "SpaceMoney",
+      "url": "https://spacemoney.com.br/investimentos/fundos-de-investimentos/eneva-cessao-parnaiba-ii-fidcs",
+      "via": "site"
+    },
     {
       "id": "2026-12-21-brava-sondas-360-onshore",
       "date": "2026-12-21",
