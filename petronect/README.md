@@ -60,3 +60,5 @@ Fila de aprovação, pipeline e mapa: hilong.hilongbrazil.com → Corporate and 
 - Aprovadores: Marcio Vianna, Li Kewei ou o **Trade team** (só pelo clique confirmado; `decidido_por` = `trade`). Aprovação do Trade tem o mesmo efeito: em oportunidade "ambos", o Marketing também recebe os documentos.
 - Leia a fila de novo depois de ler os cliques: a oportunidade clicada pelo Trade já está `approved`, e o `decision` do e-mail tem de sair dessa leitura.
 - Aprovação pelo clique do Trade não gera o aviso curto "approved by" ao próprio Trade: o e-mail dos documentos já traz o nome.
+- A tarefa de documentos roda de hora em hora, **24 horas por dia** (decisão do Marcio, 22/12/2026; antes, só das 7h às 22h), porque o expediente da China cai na noite e na madrugada de Brasília. Toda rodada envia normalmente, inclusive de madrugada.
+- O clique do Marketing ainda não vale como aprovação (decisão do Marcio, 22/12/2026).

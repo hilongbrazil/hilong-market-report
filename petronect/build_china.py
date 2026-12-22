@@ -121,8 +121,8 @@ def how(team):
          "商机分为上游、中游、下游三个板块。新商机列于顶部并标注 NEW / 新；其下为所有仍在招标中的商机，按投标截止时间排序。"),
         ("For each opportunity, click Interested or Not interested and press Confirm on the page that opens.",
          "请对每个商机点击“有兴趣”或“无兴趣”，并在打开的页面上点击“确认”。"),
-        ("Interested: Li Marcitao sends your team the technical documents and the PPU (price sheet) of that opportunity by email, normally within one hour (7 am–10 pm Brasília time). Marcio Vianna and Li Kewei are in copy." + ok_en,
-         "点击“有兴趣”后，Li Marcitao 将通过邮件向贵团队发送该商机的技术文件和 PPU（报价表），通常在 1 小时内（巴西利亚时间 7:00–22:00）发出，并抄送 Marcio Vianna 和 Li Kewei。" + ok_zh),
+        ("Interested: Li Marcitao sends your team the technical documents and the PPU (price sheet) of that opportunity by email, normally within one hour, day or night. Marcio Vianna and Li Kewei are in copy." + ok_en,
+         "点击“有兴趣”后，Li Marcitao 将通过邮件向贵团队发送该商机的技术文件和 PPU（报价表），通常在 1 小时内（全天 24 小时）发出，并抄送 Marcio Vianna 和 Li Kewei。" + ok_zh),
         ("Not interested: the opportunity leaves your list. No click: it stays on the list until the deadline. You can change your answer by clicking the other button.",
          "点击“无兴趣”后，该商机将从贵团队的清单中移除；未点击的商机将保留至截止日期。点击另一个按钮即可更改选择。"),
     ]
