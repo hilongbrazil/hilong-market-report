@@ -112,6 +112,8 @@ HERO = "https://hilongbrazil.com/assets/img/li-marcitao-petronect.jpg"
 
 def how(team):
     t = TEAM[team]
+    ok_en = " Your click also approves the opportunity: no further management approval is needed." if team == "trade" else ""   # regra de 22/12/2026
+    ok_zh = "点击确认即视为批准，无需管理层另行审批。" if team == "trade" else ""
     return [
         (f"Daily list of Petrobras (Petronect) opportunities for the {t[2]}: {t[0].lower()} within Hilong's scope. It is sent only on days with new opportunities.",
          f"本清单为{t[3]}每日汇总海隆业务范围内的巴西国家石油公司（Petronect）{t[1]}类招标商机，仅在有新商机的日子发送。"),
@@ -119,8 +121,8 @@ def how(team):
          "商机分为上游、中游、下游三个板块。新商机列于顶部并标注 NEW / 新；其下为所有仍在招标中的商机，按投标截止时间排序。"),
         ("For each opportunity, click Interested or Not interested and press Confirm on the page that opens.",
          "请对每个商机点击“有兴趣”或“无兴趣”，并在打开的页面上点击“确认”。"),
-        ("Interested: Li Marcitao sends your team the technical documents and the PPU (price sheet) of that opportunity by email, normally within one hour (7 am–10 pm Brasília time). Marcio Vianna and Li Kewei are in copy.",
-         "点击“有兴趣”后，Li Marcitao 将通过邮件向贵团队发送该商机的技术文件和 PPU（报价表），通常在 1 小时内（巴西利亚时间 7:00–22:00）发出，并抄送 Marcio Vianna 和 Li Kewei。"),
+        ("Interested: Li Marcitao sends your team the technical documents and the PPU (price sheet) of that opportunity by email, normally within one hour (7 am–10 pm Brasília time). Marcio Vianna and Li Kewei are in copy." + ok_en,
+         "点击“有兴趣”后，Li Marcitao 将通过邮件向贵团队发送该商机的技术文件和 PPU（报价表），通常在 1 小时内（巴西利亚时间 7:00–22:00）发出，并抄送 Marcio Vianna 和 Li Kewei。" + ok_zh),
         ("Not interested: the opportunity leaves your list. No click: it stays on the list until the deadline. You can change your answer by clicking the other button.",
          "点击“无兴趣”后，该商机将从贵团队的清单中移除；未点击的商机将保留至截止日期。点击另一个按钮即可更改选择。"),
     ]

@@ -53,3 +53,10 @@ Fila de aprovação, pipeline e mapa: hilong.hilongbrazil.com → Corporate and 
 - Time que já tinha recebido os documentos por clique recebe, quando a aprovação sai, só um aviso curto com o nome do aprovador, sem anexos.
 - `build_digest.py digest.json out.html out.txt en` monta o mesmo resumo para o Li Kewei, em inglês com objeto e resumo também em chinês (usa `date` "DD/MM/AAAA" e, em cada opp, `en` e `zh` = {title, summary, view}). Imprime o assunto.
 - Aviso de prazo da proposta alterado: sempre para Marcio Vianna **e** Li Kewei, tanto na varredura das 19h50 quanto quando a mudança aparece na tarefa de hora em hora.
+- **Clique do Trade = aprovação (22/12/2026):** o "Interested" confirmado pelo Trade já aprova a oportunidade no banco (`supabase/17_trade_aprova.sql`: `decidido_por` = `trade`, `decidido_nome` = `Trade team`, `decidido_via` = `clique`) e a põe no pipeline. O e-mail sai com "APPROVED BY Trade team". O Centro e a resposta por e-mail ficam para as que o Trade não clicou. No clique do Marketing nada muda: pede os documentos e, sem aprovação, o e-mail diz "MANAGEMENT APPROVAL PENDING".
+
+### Regras em vigor desde 22/12/2026 (valem sobre o texto da tarefa de hora em hora)
+
+- Aprovadores: Marcio Vianna, Li Kewei ou o **Trade team** (só pelo clique confirmado; `decidido_por` = `trade`). Aprovação do Trade tem o mesmo efeito: em oportunidade "ambos", o Marketing também recebe os documentos.
+- Leia a fila de novo depois de ler os cliques: a oportunidade clicada pelo Trade já está `approved`, e o `decision` do e-mail tem de sair dessa leitura.
+- Aprovação pelo clique do Trade não gera o aviso curto "approved by" ao próprio Trade: o e-mail dos documentos já traz o nome.

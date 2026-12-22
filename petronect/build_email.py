@@ -26,6 +26,7 @@ T = {  # títulos das seções
 
 # quem decide: cargos para o e-mail (o nome vem do banco: decidido_nome)
 CARGO = {"marcio.vianna@hilonggroup.com": ("Strategic Manager", "战略经理"), "likewei@hilonggroup.com": ("General Manager", "总经理")}
+# time com poder de aprovação: o "Interested" confirmado pelo Trade já aprova (22/12/2026)
 TEAM = {"marketing": ("Marketing team", "市场团队"), "trade": ("Trade team", "贸易团队")}
 
 
@@ -45,7 +46,10 @@ def decision(d, lang):
         t = datetime.fromisoformat(k["decidido_em"].replace("Z", "+00:00"))
         t = (t if t.tzinfo else t.replace(tzinfo=timezone.utc)).astimezone(timezone(timedelta(hours=-3)))   # Brasília
         when = f"{t.day} {t:%b} {t.year}" if lang == "en" else f"{t.year}年{t.month}月{t.day}日"
-    nome, cargo = k.get("decidido_nome"), CARGO.get((k.get("decidido_por") or "").lower())
+    if k.get("decidido_por") in TEAM:   # aprovada pelo clique do próprio time
+        nome, cargo, team = TEAM[k["decidido_por"]][i], None, ""
+    else:
+        nome, cargo = k.get("decidido_nome"), CARGO.get((k.get("decidido_por") or "").lower())
     if lang == "en":
         who = (nome + (f", {cargo[0]}" if cargo else "")) if nome else "Hilong Brazil management"
     else:
