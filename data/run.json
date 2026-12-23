@@ -1,7 +1,7 @@
 {
-  "run_at": "2026-12-22T22:16:46-03:00",
-  "searches": 12,
-  "new_items": 2,
+  "run_at": "2026-12-23T06:20:16-03:00",
+  "searches": 60,
+  "new_items": 4,
   "schedule": {
     "type": "times",
     "times": [
@@ -16,83 +16,342 @@
     "PetroNotícias",
     "Agência Petrobras",
     "Petrobras",
+    "PetroReconcavo",
+    "Brava Energia",
+    "Origem Energia",
+    "Carmo Energy",
+    "Mandacaru Energia",
+    "Seacrest Petróleo",
+    "PRIO",
+    "Eneva",
+    "Alvopetro",
+    "PetroVictory",
+    "Petroborn",
+    "Vipetro",
+    "Equinor",
+    "TotalEnergies",
+    "Perenco",
+    "Transpetro",
+    "ANP",
     "SLB",
     "Baker Hughes",
     "Weatherford",
-    "Tenaris",
     "Expro",
+    "Tenaris",
     "Confab",
     "Apolo Tubulars",
     "Jereh",
     "Kerui",
     "Inpasa",
     "TAG",
-    "Argentina",
+    "Sondas terrestres",
     "Vaca Muerta",
-    "YPF",
+    "Venezuela",
+    "Guiana",
     "Colômbia",
-    "Guiana"
+    "Bolívia",
+    "Equador"
   ],
   "queries": [
     {
-      "q": "Site oficial: Click Petróleo e Gás (categoria Petróleo e Gás) — não abriu (permissão de leitura não respondida); busca: clickpetroleoegas.com.br petróleo Petrobras 22 dezembro 2026",
+      "q": "Site oficial: Carmo Energy — não abriu (permissão de leitura não respondida)",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Site oficial: Click Petróleo e Gás (categoria Setor Offshore) — não abriu; busca: clickpetroleoegas setor offshore plataforma FPSO dezembro 2026",
+      "q": "Site oficial: PetroReconcavo — não abriu (permissão de leitura não respondida)",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "eixos petróleo e gás notícias 22/12/2026",
+      "q": "Site oficial: Brava Energia — não abriu (permissão de leitura não respondida)",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "PetroNotícias Agência Petrobras sonda contrato 22 de dezembro de 2026",
+      "q": "Site oficial: Origem Energia — não abriu (permissão de leitura não respondida)",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Petrobras anuncia 22 de dezembro de 2026",
+      "q": "Site oficial: Mandacaru Energia — não abriu (permissão de leitura não respondida)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Seacrest Petróleo — não abriu (permissão de leitura não respondida)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: PetroVictory — não abriu (permissão de leitura não respondida)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Alvopetro — não abriu (permissão de leitura não respondida)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Petroborn — não abriu (permissão de leitura não respondida)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Eneva — não abriu (permissão de leitura não respondida)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Petrobras — não abriu (permissão de leitura não respondida)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Equinor — não abriu (permissão de leitura não respondida)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Perenco — não abriu (permissão de leitura não respondida)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: PRIO — não abriu (permissão de leitura não respondida)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: TotalEnergies — não abriu (permissão de leitura não respondida)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Transpetro — não abriu (permissão de leitura não respondida)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: ANP — não abriu (permissão de leitura não respondida)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: SLB — não abriu (permissão de leitura não respondida)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Baker Hughes — não abriu (permissão de leitura não respondida)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Weatherford — não abriu (permissão de leitura não respondida)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Tenaris — não abriu (permissão de leitura não respondida)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Expro — não abriu (permissão de leitura não respondida)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Jereh — não abriu (permissão de leitura não respondida)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Kerui — não abriu (permissão de leitura não respondida)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Inpasa — não abriu (permissão de leitura não respondida)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Click Petróleo e Gás (categoria Petróleo e Gás) — não abriu (permissão de leitura não respondida)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Click Petróleo e Gás (categoria Setor Offshore) — não abriu (permissão de leitura não respondida)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "eixos petróleo e gás notícias — não abriu (permissão de leitura não respondida)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "PetroNotícias — não abriu (permissão de leitura não respondida)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Petrobras notícia 23 dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "clickpetroleoegas petróleo gás dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "PetroReconcavo OR Brava Energia OR Origem Energia fato relevante dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Carmo Energy OR Mandacaru Energia OR Seacrest Petróleo notícias dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "PRIO fato relevante comunicado dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Eneva comunicado ao mercado dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "ANP petróleo gás notícia 22 dezembro 2026",
       "ch": "site",
       "found": 1
     },
     {
-      "q": "SLB Baker Hughes Weatherford Brazil contract December 2026",
+      "q": "Alvopetro OR PetroVictory OR Petroborn OR Vipetro December 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Tenaris Confab Expro Brasil notícia dezembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Jereh Kerui oilfield news December 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Inpasa TAG Transportadora Associada de Gás Apolo Tubulars notícia",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "SLB OR Baker Hughes OR Weatherford OR Tenaris OR Expro contract award December 21 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Vaca Muerta YPF Ecopetrol petróleo noticias 22 diciembre 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "petróleo Argentina Colombia Guyana noticia 22 de diciembre de 2026 perforación",
+      "q": "petróleo gás Brasil notícias hoje 23/12/2026",
       "ch": "site",
       "found": 1
+    },
+    {
+      "q": "Petrobras anuncia contrato sonda poço dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "site:clickpetroleoegas.com.br Petrobras",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Vaca Muerta YPF noticias 22 diciembre 2026",
+      "ch": "site",
+      "found": 1
+    },
+    {
+      "q": "Eneva Venezuela acuerdo participación PDVSA",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Equinor OR TotalEnergies OR Perenco Brasil notícia dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "SLB OR Baker Hughes OR Weatherford OR Expro contract Brazil December 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Tenaris OR Confab OR Apolo Tubulars OR Jereh OR Kerui Brasil dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Eneva PDVSA Acema Las Piedritas",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Ecopetrol OR Petroperú OR Staatsolie OR ExxonMobil Guyana news December 22 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Transpetro OR TAG Transportadora OR Inpasa notícia 22 dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "sonda terrestre workover contrato onshore Bahia Sergipe Potiguar dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Eneva Venezuela campos maduros contrato assinado PDVSA dezembro",
+      "ch": "site",
+      "found": 1
+    },
+    {
+      "q": "Petrobras PRIO Brava PetroReconcavo ações notícia 22 de dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "oilnow Guyana Suriname news December 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Origem Energia OR Seacrest OR Equinor Brasil OR Bacalhau notícia dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Ecopetrol noticias 22 diciembre 2026 perforación",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Vista Energy OR Pan American Energy OR Pluspetrol OR Tecpetrol noticia 23 diciembre 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "YPFB OR Petroperú OR Petroecuador noticia petróleo 22 diciembre 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Baker Hughes OR SLB OR Halliburton Brasil Petrobras contrato dezembro",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "PetroReconcavo Bahiagás contrato gás 2027 2031",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Petrobras Reuters December 22 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "PetroNotícias dezembro 2026 contrato Petrobras sonda plataforma",
+      "ch": "site",
+      "found": 0
     }
   ],
   "sites": [
@@ -106,7 +365,7 @@
       "name": "PetroReconcavo",
       "url": "https://ri.petroreconcavo.com.br/",
       "status": "bloqueado",
-      "found": 1
+      "found": 0
     },
     {
       "name": "Brava Energia",
@@ -154,7 +413,7 @@
       "name": "Eneva",
       "url": "https://ri.eneva.com.br/en/information-to-the-market/material-facts-and-notices-to-the-market/",
       "status": "bloqueado",
-      "found": 0
+      "found": 1
     },
     {
       "name": "Vipetro",
@@ -164,14 +423,14 @@
     },
     {
       "name": "Petrobras",
-      "url": "https://agencia.petrobras.com.br/en/mais-recentes",
-      "status": "sem_itens",
+      "url": "https://agencia.petrobras.com.br/mais-recentes",
+      "status": "bloqueado",
       "found": 0
     },
     {
       "name": "Equinor",
-      "url": "https://www.equinor.com.br/todas-as-noticias",
-      "status": "sem_itens",
+      "url": "https://www.equinor.com.br/noticias",
+      "status": "bloqueado",
       "found": 0
     },
     {
@@ -202,7 +461,7 @@
       "name": "ANP",
       "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados",
       "status": "bloqueado",
-      "found": 0
+      "found": 1
     },
     {
       "name": "SLB",
