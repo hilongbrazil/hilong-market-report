@@ -1,7 +1,7 @@
 {
-  "run_at": "2026-12-23T06:20:16-03:00",
-  "searches": 91,
-  "new_items": 6,
+  "run_at": "2026-12-23T12:40:00-03:00",
+  "searches": 12,
+  "new_items": 0,
   "schedule": {
     "type": "times",
     "times": [
@@ -15,169 +15,27 @@
     "eixos",
     "PetroNotícias",
     "Agência Petrobras",
-    "Petrobras",
+    "Carmo Energy",
     "PetroReconcavo",
     "Brava Energia",
     "Origem Energia",
-    "Carmo Energy",
     "Mandacaru Energia",
     "Seacrest Petróleo",
-    "PRIO",
-    "Eneva",
-    "Alvopetro",
     "PetroVictory",
+    "Alvopetro",
     "Petroborn",
+    "Eneva",
     "Vipetro",
+    "Petrobras",
     "Equinor",
-    "TotalEnergies",
     "Perenco",
+    "PRIO",
+    "TotalEnergies",
     "Transpetro",
     "ANP",
-    "SLB",
-    "Baker Hughes",
-    "Weatherford",
-    "Expro",
-    "Tenaris",
-    "Confab",
-    "Apolo Tubulars",
-    "Jereh",
-    "Kerui",
-    "Inpasa",
-    "TAG",
-    "Sondas terrestres",
-    "Vaca Muerta",
-    "Venezuela",
-    "Guiana",
-    "Colômbia",
-    "Bolívia",
-    "Equador"
+    "Onshore Nordeste"
   ],
   "queries": [
-    {
-      "q": "Site oficial: Carmo Energy — não abriu (permissão de leitura não respondida)",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Site oficial: PetroReconcavo — não abriu (permissão de leitura não respondida)",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Site oficial: Brava Energia — não abriu (permissão de leitura não respondida)",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Site oficial: Origem Energia — não abriu (permissão de leitura não respondida)",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Site oficial: Mandacaru Energia — não abriu (permissão de leitura não respondida)",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Site oficial: Seacrest Petróleo — não abriu (permissão de leitura não respondida)",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Site oficial: PetroVictory — não abriu (permissão de leitura não respondida)",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Site oficial: Alvopetro — não abriu (permissão de leitura não respondida)",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Site oficial: Petroborn — não abriu (permissão de leitura não respondida)",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Site oficial: Eneva — não abriu (permissão de leitura não respondida)",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Site oficial: Petrobras — não abriu (permissão de leitura não respondida)",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Site oficial: Equinor — não abriu (permissão de leitura não respondida)",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Site oficial: Perenco — não abriu (permissão de leitura não respondida)",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Site oficial: PRIO — não abriu (permissão de leitura não respondida)",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Site oficial: TotalEnergies — não abriu (permissão de leitura não respondida)",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Site oficial: Transpetro — não abriu (permissão de leitura não respondida)",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Site oficial: ANP — não abriu (permissão de leitura não respondida)",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Site oficial: SLB — não abriu (permissão de leitura não respondida)",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Site oficial: Baker Hughes — não abriu (permissão de leitura não respondida)",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Site oficial: Weatherford — não abriu (permissão de leitura não respondida)",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Site oficial: Tenaris — não abriu (permissão de leitura não respondida)",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Site oficial: Expro — não abriu (permissão de leitura não respondida)",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Site oficial: Jereh — não abriu (permissão de leitura não respondida)",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Site oficial: Kerui — não abriu (permissão de leitura não respondida)",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Site oficial: Inpasa — não abriu (permissão de leitura não respondida)",
-      "ch": "site",
-      "found": 0
-    },
     {
       "q": "Site oficial: Click Petróleo e Gás (categoria Petróleo e Gás) — não abriu (permissão de leitura não respondida)",
       "ch": "site",
@@ -189,12 +47,32 @@
       "found": 0
     },
     {
-      "q": "eixos petróleo e gás notícias — não abriu (permissão de leitura não respondida)",
+      "q": "Site oficial: Agência Petrobras — não abriu (permissão de leitura não respondida)",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "PetroNotícias — não abriu (permissão de leitura não respondida)",
+      "q": "eixos petróleo e gás 23 dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "PetroNotícias petróleo dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "PetroReconcavo OR Brava Energia OR Carmo Energy OR Origem Energia notícia dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Alvopetro OR PetroVictory OR Mandacaru OR Seacrest OR Petroborn OR Vipetro onshore dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Eneva fato relevante dezembro 2026",
       "ch": "site",
       "found": 0
     },
@@ -204,308 +82,33 @@
       "found": 0
     },
     {
-      "q": "clickpetroleoegas petróleo gás dezembro 2026",
+      "q": "PRIO OR Equinor OR TotalEnergies OR Perenco OR Transpetro Brasil dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "PetroReconcavo OR Brava Energia OR Origem Energia fato relevante dezembro 2026",
+      "q": "ANP petróleo gás 23 dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Carmo Energy OR Mandacaru Energia OR Seacrest Petróleo notícias dezembro 2026",
+      "q": "site:clickpetroleoegas.com.br petróleo offshore Petrobras sonda",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "PRIO fato relevante comunicado dezembro 2026",
+      "q": "site:agencia.petrobras.com.br mais recentes dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Eneva comunicado ao mercado dezembro 2026",
+      "q": "petróleo gás Brasil onshore poço contrato sonda 22 dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "ANP petróleo gás notícia 22 dezembro 2026",
+      "q": "Sergipe OR Bahia OR Potiguar campo terrestre petróleo dezembro 2026 aquisição workover",
       "ch": "site",
-      "found": 1
-    },
-    {
-      "q": "Alvopetro OR PetroVictory OR Petroborn OR Vipetro December 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "petróleo gás Brasil notícias hoje 23/12/2026",
-      "ch": "site",
-      "found": 1
-    },
-    {
-      "q": "Petrobras anuncia contrato sonda poço dezembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "site:clickpetroleoegas.com.br Petrobras",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Vaca Muerta YPF noticias 22 diciembre 2026",
-      "ch": "site",
-      "found": 1
-    },
-    {
-      "q": "Eneva Venezuela acuerdo participación PDVSA",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Equinor OR TotalEnergies OR Perenco Brasil notícia dezembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "SLB OR Baker Hughes OR Weatherford OR Expro contract Brazil December 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Tenaris OR Confab OR Apolo Tubulars OR Jereh OR Kerui Brasil dezembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Eneva PDVSA Acema Las Piedritas",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Ecopetrol OR Petroperú OR Staatsolie OR ExxonMobil Guyana news December 22 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Transpetro OR TAG Transportadora OR Inpasa notícia 22 dezembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "sonda terrestre workover contrato onshore Bahia Sergipe Potiguar dezembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Eneva Venezuela campos maduros contrato assinado PDVSA dezembro",
-      "ch": "site",
-      "found": 1
-    },
-    {
-      "q": "Petrobras PRIO Brava PetroReconcavo ações notícia 22 de dezembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "oilnow Guyana Suriname news December 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Origem Energia OR Seacrest OR Equinor Brasil OR Bacalhau notícia dezembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Ecopetrol noticias 22 diciembre 2026 perforación",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Vista Energy OR Pan American Energy OR Pluspetrol OR Tecpetrol noticia 23 diciembre 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "YPFB OR Petroperú OR Petroecuador noticia petróleo 22 diciembre 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Baker Hughes OR SLB OR Halliburton Brasil Petrobras contrato dezembro",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "PetroReconcavo Bahiagás contrato gás 2027 2031",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Petrobras Reuters December 22 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "PetroNotícias dezembro 2026 contrato Petrobras sonda plataforma",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Carmo Energy",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: PetroReconcavo",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Brava Energia",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Origem Energia",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Mandacaru Energia",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Seacrest Petróleo",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: PetroVictory",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Alvopetro",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Alvopetro",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Petroborn",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Eneva",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Vipetro",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Petrobras",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Equinor",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Perenco",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: PRIO",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: TotalEnergies",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Transpetro",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: ANP",
-      "ch": "linkedin",
-      "found": 1
-    },
-    {
-      "q": "LinkedIn: SLB",
-      "ch": "linkedin",
-      "found": 1
-    },
-    {
-      "q": "LinkedIn: Baker Hughes",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Weatherford",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Tenaris",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Expro",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Confab",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Apolo Tubulars",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Jereh",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Kerui",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Kerui",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: Inpasa",
-      "ch": "linkedin",
-      "found": 0
-    },
-    {
-      "q": "LinkedIn: TAG",
-      "ch": "linkedin",
       "found": 0
     }
   ],
