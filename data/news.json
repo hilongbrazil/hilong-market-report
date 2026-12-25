@@ -1,6 +1,25 @@
 {
-  "updated_at": "2026-12-25T06:30:00-03:00",
+  "updated_at": "2026-12-25T12:40:00-03:00",
   "items": [
+    {
+      "id": "2026-12-23-petrobras-conclui-tartaruga-verde-espadarte",
+      "date": "2026-12-23",
+      "region": "BR",
+      "country": "BR",
+      "operator": "Petrobras",
+      "category": "fusoes",
+      "environment": "offshore",
+      "relevance": 4,
+      "title_pt": "Petrobras conclui a compra dos 50% da Petronas em Tartaruga Verde e Espadarte Módulo III e volta a ter 100% dos campos",
+      "title_en": "Petrobras closes the purchase of Petronas' 50% in Tartaruga Verde and Espadarte Module III, regaining 100% of the fields",
+      "title_zh": "Petrobras 完成收购 Petronas 所持 Tartaruga Verde 和 Espadarte Module III 油田 50% 权益，重新持有 100%",
+      "summary_pt": "Após a aprovação da ANP e demais condições, a Petrobras concluiu em 23/12 a aquisição e segue operadora dos campos no sul da Bacia de Campos, que produzem cerca de 55 mil boe/d pelo FPSO Cidade de Campos dos Goytacazes. O preço final reflete ajustes do acordo.",
+      "summary_en": "After ANP approval and other conditions were met, Petrobras completed the deal on December 23 and remains operator of the southern Campos Basin fields, which produce about 55,000 boe/d through the FPSO Cidade de Campos dos Goytacazes. The final price reflects contractual adjustments.",
+      "summary_zh": "在获得 ANP 批准并满足其他条件后，Petrobras 于 12 月 23 日完成交易，继续担任坎波斯盆地南部这两个油田的作业者。油田通过 FPSO Cidade de Campos dos Goytacazes 生产，产量约 5.5 万桶油当量/日；最终价格按协议条款调整。",
+      "source": "Suno Notícias",
+      "url": "https://www.suno.com.br/noticias/petr3-petrobras-conclui-aquisicao-tartaruga-verde/",
+      "via": "site"
+    },
     {
       "id": "2026-12-24-petrobras-p79-buzios8-topo-producao",
       "date": "2026-12-24",
