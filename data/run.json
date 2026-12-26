@@ -1,7 +1,7 @@
 {
-  "run_at": "2026-12-25T12:40:00-03:00",
-  "searches": 14,
-  "new_items": 1,
+  "run_at": "2026-12-25T22:25:00-03:00",
+  "searches": 11,
+  "new_items": 2,
   "schedule": {
     "type": "times",
     "times": [
@@ -12,25 +12,27 @@
   },
   "terms": [
     "Click Petróleo e Gás",
-    "Agência Petrobras",
     "eixos",
     "PetroNotícias",
+    "Agência Petrobras",
     "Petrobras",
-    "PetroReconcavo",
-    "Brava Energia",
-    "Origem Energia",
-    "Eneva",
-    "Alvopetro",
-    "PetroVictory",
-    "Carmo Energy",
-    "Mandacaru Energia",
-    "Vipetro",
-    "PRIO",
-    "Equinor",
-    "TotalEnergies",
-    "ANP",
-    "Petronas",
-    "Bacia de Campos"
+    "SLB",
+    "Baker Hughes",
+    "Weatherford",
+    "Tenaris",
+    "Confab",
+    "Expro",
+    "Apolo Tubulars",
+    "Jereh",
+    "Kerui",
+    "Inpasa",
+    "TAG",
+    "Argentina",
+    "Vaca Muerta",
+    "YPF",
+    "Ecopetrol",
+    "Guiana",
+    "GeoPark"
   ],
   "queries": [
     {
@@ -59,47 +61,57 @@
       "found": 0
     },
     {
-      "q": "Petrobras notícia 24 dezembro 2026",
+      "q": "SLB OR Baker Hughes OR Weatherford Brazil contract December 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "clickpetroleoegas petróleo onshore sonda dezembro 2026",
+      "q": "Tenaris OR Confab OR Expro OR Apolo Tubulars news December 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "PetroReconcavo OR Brava Energia OR Origem Energia OR Eneva fato relevante dezembro 2026",
+      "q": "Jereh OR Kerui OR Inpasa OR TAG Transportadora Associada de Gás dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "ANP notícia 24 dezembro 2026 petróleo gás",
+      "q": "Vaca Muerta OR Ecopetrol OR Guyana OR YPF petróleo 24 25 diciembre 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "PRIO OR Equinor OR TotalEnergies Brasil petróleo 24 dezembro 2026",
+      "q": "site:clickpetroleoegas.com.br petróleo offshore Petrobras sonda",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Alvopetro OR PetroVictory OR Carmo Energy OR Mandacaru Energia OR Vipetro dezembro 2026",
+      "q": "eixos / PetroNotícias / Agência Petrobras petróleo gás 24 dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Petrobras Petronas Tartaruga Verde US$ 450 milhões",
-      "ch": "site",
-      "found": 1
-    },
-    {
-      "q": "eixos petróleo e gás notícias 24 de dezembro 2026",
+      "q": "Petrobras news December 24 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "petronoticias dezembro 2026 contrato sonda workover onshore",
+      "q": "Baker Hughes OR SLB OR Weatherford Latin America contract December 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Vaca Muerta petroleras noticias 25 de diciembre 2026",
+      "ch": "site",
+      "found": 2
+    },
+    {
+      "q": "Kerui OR Jereh petroleum equipment order December 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "PetroNotícias 24 dezembro 2026 petróleo contrato",
       "ch": "site",
       "found": 0
     }
