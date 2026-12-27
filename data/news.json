@@ -1,6 +1,25 @@
 {
-  "updated_at": "2026-12-26T06:20:32-03:00",
+  "updated_at": "2026-12-27T06:19:10-03:00",
   "items": [
+    {
+      "id": "2026-12-26-ypf-tres-areas-argentina-lng",
+      "date": "2026-12-26",
+      "region": "SA",
+      "country": "AR",
+      "operator": "YPF",
+      "category": "investimentos",
+      "environment": "onshore",
+      "relevance": 2,
+      "title_pt": "YPF pede três novas áreas em Vaca Muerta para ampliar o Argentina LNG para 18 milhões de t/ano",
+      "title_en": "YPF seeks three new Vaca Muerta areas to expand Argentina LNG to 18 MTPA with a third FLNG",
+      "title_zh": "YPF 申请 Vaca Muerta 三个新区块，拟借第三艘 FLNG 将 Argentina LNG 扩至每年 1800 万吨",
+      "summary_pt": "A YPF iniciou o trâmite de três concessões (Loma La Lata Oeste Norte e Sul e Rincón del Mangrullo Sur) para levar o Argentina LNG de 12 para 18 Mt/ano com um terceiro FLNG. Seriam cerca de 600 poços a mais, totalizando 2.000 poços e 90 milhões de m³/d; a concessão é esperada até fevereiro.",
+      "summary_en": "YPF has started the process for three concessions (Loma La Lata Oeste Norte and Sur, Rincón del Mangrullo Sur) to take Argentina LNG from 12 to 18 MTPA with a third FLNG vessel. They would need about 600 more wells, for a 2,000-well, 90 million m³/d programme; the concession is expected by February.",
+      "summary_zh": "YPF 已为 Loma La Lata Oeste Norte、Oeste Sur 和 Rincón del Mangrullo Sur 三个区块启动特许申请，拟借第三艘 FLNG 将 Argentina LNG 从每年 1200 万吨扩至 1800 万吨。预计新增约 600 口井，总计 2000 口井、9000 万立方米/日，特许权有望 2 月前获批。",
+      "source": "Diario Río Negro",
+      "url": "https://www.rionegro.com.ar/energia/ypf-tramita-tres-nuevas-areas-de-vaca-muerta-para-ampliar-el-proyecto-argentina-lng/",
+      "via": "site"
+    },
     {
       "id": "2026-12-24-anp-royalties-outubro-9-89-bi",
       "date": "2026-12-24",
