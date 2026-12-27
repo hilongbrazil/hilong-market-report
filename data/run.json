@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-26T12:20:00-03:00",
+  "run_at": "2026-12-26T22:20:00-03:00",
   "searches": 12,
   "new_items": 0,
   "schedule": {
@@ -15,24 +15,22 @@
     "eixos",
     "PetroNotícias",
     "Agência Petrobras",
-    "Carmo Energy",
-    "PetroReconcavo",
-    "Brava Energia",
-    "Origem Energia",
-    "Mandacaru Energia",
-    "Seacrest Petróleo",
-    "PetroVictory",
-    "Alvopetro",
-    "Petroborn",
-    "Eneva",
-    "Vipetro",
-    "Petrobras",
-    "Equinor",
-    "Perenco",
-    "PRIO",
-    "TotalEnergies",
-    "Transpetro",
-    "ANP"
+    "SLB",
+    "Baker Hughes",
+    "Weatherford",
+    "Tenaris",
+    "Expro",
+    "Confab",
+    "Apolo Tubulars",
+    "Jereh",
+    "Kerui",
+    "Inpasa",
+    "TAG",
+    "Halliburton",
+    "Argentina",
+    "Vaca Muerta",
+    "Colômbia",
+    "Guiana"
   ],
   "queries": [
     {
@@ -61,37 +59,37 @@
       "found": 0
     },
     {
-      "q": "PetroReconcavo OR \"Brava Energia\" OR \"Carmo Energy\" OR \"Origem Energia\" OR Eneva notícia dezembro 2026",
+      "q": "SLB OR \"Baker Hughes\" OR Weatherford Brazil contract December 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Petrobras anuncia 26 dezembro 2026",
+      "q": "Tenaris OR Confab OR Expro OR \"Apolo Tubulars\" Brasil dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "ANP petróleo gás notícia 26/12/2026",
+      "q": "Jereh OR Kerui OR Inpasa OR \"TAG Transportadora Associada de Gás\" notícia dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "site:clickpetroleoegas.com.br petróleo dezembro 2026",
+      "q": "YPF OR Ecopetrol OR Guyana OR \"Vaca Muerta\" oil news December 26 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "eixos OR petronoticias petróleo gás 26 dezembro 2026",
+      "q": "site:clickpetroleoegas.com.br petróleo offshore Petrobras",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "PRIO OR Equinor OR TotalEnergies OR Perenco OR Transpetro Brasil notícia 25 dezembro 2026",
+      "q": "eixos OR PetroNotícias OR \"Agência Petrobras\" petróleo gás 26 dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Alvopetro OR PetroVictory OR Mandacaru OR Seacrest OR Petroborn OR Vipetro dezembro 2026",
+      "q": "SLB OR Halliburton OR Weatherford Argentina OR Guyana OR Colombia contract December 2026",
       "ch": "site",
       "found": 0
     }
