@@ -1,7 +1,7 @@
 {
-  "run_at": "2026-12-27T22:14:00-03:00",
-  "searches": 12,
-  "new_items": 0,
+  "run_at": "2026-12-28T06:17:07-03:00",
+  "searches": 32,
+  "new_items": 1,
   "schedule": {
     "type": "times",
     "times": [
@@ -11,10 +11,24 @@
     ]
   },
   "terms": [
-    "Click Petróleo e Gás",
-    "Agência Petrobras",
-    "eixos",
-    "PetroNotícias",
+    "Carmo Energy",
+    "PetroReconcavo",
+    "Brava Energia",
+    "Origem Energia",
+    "Mandacaru Energia",
+    "Seacrest Petróleo",
+    "PetroVictory",
+    "Alvopetro",
+    "Petroborn",
+    "Vipetro",
+    "Eneva",
+    "Petrobras",
+    "Equinor",
+    "Perenco",
+    "PRIO",
+    "TotalEnergies",
+    "Transpetro",
+    "ANP",
     "SLB",
     "Baker Hughes",
     "Weatherford",
@@ -26,74 +40,177 @@
     "Kerui",
     "Inpasa",
     "TAG",
+    "Shell",
+    "Click Petróleo e Gás",
+    "eixos",
+    "PetroNotícias",
+    "Imposto de exportação",
     "Argentina",
     "Vaca Muerta",
-    "YPF",
     "Colômbia",
-    "Ecopetrol",
-    "Guiana",
     "Equador",
-    "Bolívia"
+    "Guiana",
+    "Suriname"
   ],
   "queries": [
     {
-      "q": "Site oficial: Click Petróleo e Gás (categoria Petróleo e Gás) – página não abriu",
+      "q": "Site oficial: Carmo Energy (WebFetch bloqueado) — busca: Carmo Energy notícias",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Site oficial: Click Petróleo e Gás (categoria Setor Offshore) – página não abriu",
+      "q": "Site oficial: PetroReconcavo — busca: PetroReconcavo fato relevante comunicado ao mercado",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Site oficial: Agência Petrobras (mais recentes) – página não abriu",
+      "q": "Site oficial: Brava Energia — busca: Brava Energia fato relevante",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "SLB OR \"Baker Hughes\" OR Weatherford Brazil contract December 2026",
+      "q": "Site oficial: Origem Energia — busca: Origem Energia notícias",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Tenaris OR Confab OR Expro OR \"Apolo Tubulars\" Brasil dezembro 2026",
+      "q": "Site oficial: Mandacaru Energia e Seacrest Petróleo — busca: Mandacaru Energia OR Seacrest Petróleo",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Jereh OR Kerui OR Inpasa OR \"TAG Transportadora Associada de Gás\" notícia dezembro 2026",
+      "q": "Site oficial: PetroVictory e Alvopetro — busca: PetroVictory OR Alvopetro press release",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Vaca Muerta OR Ecopetrol OR Guyana OR YPF petróleo 27 diciembre 2026",
+      "q": "Site oficial: Petroborn e Vipetro — busca: Petroborn OR Vipetro petróleo",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "eixos petróleo gás 27 dezembro 2026",
+      "q": "Site oficial: Eneva — busca: Eneva fato relevante comunicado",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "PetroNotícias petróleo 27 dezembro 2026",
+      "q": "Site oficial: Petrobras — busca: Petrobras notícia 27 de dezembro",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "site:clickpetroleoegas.com.br petróleo dezembro 2026",
+      "q": "Site oficial: Equinor, Perenco e TotalEnergies — busca: Equinor/Perenco/TotalEnergies Brasil",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Agência Petrobras notícia 27 dezembro 2026",
+      "q": "Site oficial: PRIO — busca: PRIO fato relevante comunicado",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Guyana OR Ecopetrol OR Petroecuador OR YPFB oil news December 27 2026",
+      "q": "Site oficial: Transpetro — busca: Transpetro notícia dezembro",
       "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: ANP — busca: ANP notícias comunicados 26-28 dezembro",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Click Petróleo e Gás (categorias Petróleo e Gás e Setor Offshore; WebFetch bloqueado) — busca no site",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "PetroNotícias: sondas e contratos dezembro",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "eixos: petróleo e gás 28 dezembro",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Petróleo Petrobras matérias de 27/12/2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Petróleo e gás Brasil 27 dezembro produção",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: SLB, Baker Hughes e Weatherford — busca: contratos no Brasil",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Tenaris e Confab, Apolo Tubulars — busca: Tenaris Brasil OR Confab OR Apolo Tubulars",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Imposto de exportação de petróleo 12% até março de 2027",
+      "ch": "site",
+      "found": 1
+    },
+    {
+      "q": "Argentina: Vaca Muerta, YPF, Vista notícias 27 dezembro",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Ecopetrol, Petroecuador, YPFB, Petroperú notícias 27 dezembro",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Guiana e Suriname: petróleo 27 dezembro",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Expro, Jereh e Kerui — busca: notícias dezembro Brasil e América Latina",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Inpasa e TAG — busca: Inpasa OR TAG Transportadora Associada de Gás",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Sondas terrestres e workover: Bahia, Sergipe, Rio Grande do Norte",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Shell Brasil petróleo dezembro",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Click Petróleo e Gás: Petrobras plataforma poço campo",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Agência Petrobras dezembro",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Petróleo Brasil e Argentina matérias de 28/12/2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Petrobras, PRIO, Brava vídeos de produção",
+      "ch": "youtube",
       "found": 0
     }
   ],
@@ -167,7 +284,7 @@
     {
       "name": "Petrobras",
       "url": "https://agencia.petrobras.com.br/en/listar-editoria?delta=40",
-      "status": "sem_itens",
+      "status": "bloqueado",
       "found": 0
     },
     {
