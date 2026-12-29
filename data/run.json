@@ -1,6 +1,6 @@
 {
-  "run_at": "2026-12-28T12:24:00-03:00",
-  "searches": 12,
+  "run_at": "2026-12-28T22:20:00-03:00",
+  "searches": 11,
   "new_items": 0,
   "schedule": {
     "type": "times",
@@ -12,29 +12,27 @@
   },
   "terms": [
     "Click Petróleo e Gás",
+    "Agência Petrobras",
     "eixos",
     "PetroNotícias",
-    "Agência Petrobras",
-    "Carmo Energy",
-    "PetroReconcavo",
-    "Brava Energia",
-    "Origem Energia",
-    "Mandacaru Energia",
-    "Seacrest Petróleo",
-    "PetroVictory",
-    "Alvopetro",
-    "Petroborn",
-    "Eneva",
-    "Vipetro",
-    "Petrobras",
-    "Equinor",
-    "Perenco",
-    "PRIO",
-    "TotalEnergies",
-    "Transpetro",
-    "ANP",
-    "UTGCA",
-    "Onshore Nordeste"
+    "SLB",
+    "Baker Hughes",
+    "Weatherford",
+    "Tenaris",
+    "Confab",
+    "Expro",
+    "Apolo Tubulars",
+    "Jereh",
+    "Kerui",
+    "Inpasa",
+    "TAG",
+    "Argentina",
+    "Vaca Muerta",
+    "YPF",
+    "Colômbia",
+    "Ecopetrol",
+    "Guiana",
+    "Peru"
   ],
   "queries": [
     {
@@ -63,62 +61,32 @@
       "found": 0
     },
     {
-      "q": "PetroReconcavo OR \"Brava Energia\" OR Eneva OR \"Origem Energia\" OR Alvopetro notícia 28 dezembro 2026",
+      "q": "SLB OR \"Baker Hughes\" OR Weatherford Brazil contract December 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Petrobras OR PRIO OR Equinor OR TotalEnergies Brasil petróleo notícia dezembro 27 2026",
+      "q": "Tenaris Confab Expro Brasil dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "ANP petróleo gás notícia 28/12/2026",
+      "q": "Jereh OR Kerui OR \"Apolo Tubulars\" OR Inpasa OR \"TAG Transportadora Associada de Gás\" notícia dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "clickpetroleoegas.com.br petróleo Petrobras dezembro 2026",
+      "q": "Vaca Muerta YPF Ecopetrol Guyana oil news December 27 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "petronoticias.com.br OR eixos.com.br petróleo 28 dezembro 2026",
+      "q": "Argentina Colombia Peru petróleo noticias 28 diciembre 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "\"Agência Petrobras\" dezembro 2026 plataforma",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "ANP autorização especial UTGCA Caraguatatuba 30 dias",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "\"Carmo Energy\" OR Mandacaru OR Seacrest OR \"Petro-Victory\" OR Petroborn OR Vipetro OR PetroReconcavo dezembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Transpetro OR Perenco OR Equinor Bacalhau OR Raia notícia 26 27 28 dezembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Petrobras anuncia poço OR sonda OR contrato OR produção \"28 de dezembro de 2026\"",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Click Petróleo e Gás onshore Bahia Sergipe Rio Grande do Norte sonda workover dezembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "\"fato relevante\" petróleo Brava OR PRIO OR Eneva OR PetroReconcavo dezembro 2026",
+      "q": "clickpetroleoegas petróleo offshore 28 dezembro 2026",
       "ch": "site",
       "found": 0
     }
