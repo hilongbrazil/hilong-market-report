@@ -74,5 +74,24 @@
     "via": "site",
     "title_zh": "Vista 第三季度产量创纪录达 16.9 万桶油当量/日，增长 33%，新接入 25 口井",
     "summary_zh": "原油平均产量 14.71 万桶/日，出口占原油销量的 73%。本季度资本支出 4.6 亿美元，调整后 EBITDA 8.41 亿美元（利润率 68%），举升成本 4.7 美元/桶油当量。公司在十二个月内投产 91 口井，维持 2026 年目标。"
+  },
+  {
+    "id": "2026-10-29-petrobras-terceira-descoberta-morpho",
+    "date": "2026-10-29",
+    "region": "BR",
+    "country": "BR",
+    "operator": "Petrobras",
+    "category": "exploracao",
+    "environment": "offshore",
+    "relevance": 4,
+    "title_pt": "Petrobras anuncia terceira descoberta de petróleo no poço Morpho, na Foz do Amazonas",
+    "title_en": "Petrobras reports third oil discovery in the Morpho well, Foz do Amazonas",
+    "summary_pt": "O poço no bloco FZA-M-59, na costa do Amapá e em lâmina d'água de 2.886 m, teve a perfuração e a coleta de dados concluídas e será abandonado, procedimento padrão de encerramento. A sonda segue para a Bacia Potiguar, na costa do Rio Grande do Norte, para perfurar a locação Mãe de Ouro.",
+    "summary_en": "The well in block FZA-M-59, off Amapá in 2,886 m of water, has been drilled and logged and will now be abandoned, the standard end of operations. The rig then moves to the Potiguar Basin, off Rio Grande do Norte, to drill the Mãe de Ouro location.",
+    "source": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-10/petrobras-anuncia-3a-descoberta-de-petroleo-em-poco-na-foz-do-amazonas",
+    "via": "site",
+    "title_zh": "Petrobras 在亚马孙河口 Morpho 井获第三个石油发现",
+    "summary_zh": "该井位于 Amapá 外海 FZA-M-59 区块，水深 2,886 米，已完成钻探和测井，现将按常规程序弃井。钻井平台随后转往 Rio Grande do Norte 外海的 Potiguar 盆地，钻探 Mãe de Ouro 井位。"
   }
 ]
