@@ -1,6 +1,25 @@
 {
-  "updated_at": "2026-12-29T06:18:39-03:00",
+  "updated_at": "2026-12-29T06:49:53-03:00",
   "items": [
+    {
+      "id": "2026-12-28-inpasa-segunda-fase-lem",
+      "date": "2026-12-28",
+      "region": "BR",
+      "country": "BR",
+      "operator": "Inpasa",
+      "category": "investimentos",
+      "environment": "geral",
+      "relevance": 3,
+      "title_pt": "Inpasa avança para a segunda fase da unidade de Luís Eduardo Magalhães (BA)",
+      "title_en": "Inpasa moves to the second phase of its Luís Eduardo Magalhães plant in Bahia",
+      "title_zh": "Inpasa 位于巴伊亚州 Luís Eduardo Magalhães 的工厂进入二期阶段",
+      "summary_pt": "A empresa diz que a nova etapa amplia sua capacidade produtiva no Nordeste e no Matopiba; a unidade transforma grãos em etanol, DDGS (FortiPro), óleos vegetais e energia.",
+      "summary_en": "The company says the new phase expands its production capacity in Brazil's Northeast and the Matopiba region; the plant processes grain into ethanol, DDGS (FortiPro), vegetable oils and energy.",
+      "summary_zh": "公司表示，二期将扩大其在巴西东北部及 Matopiba 地区的产能；该工厂以谷物为原料，生产乙醇、DDGS（FortiPro）、植物油和电力。",
+      "source": "Inpasa",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7543299875468173312/",
+      "via": "linkedin"
+    },
     {
       "id": "2026-12-28-seagems-jade-contrato-condicional",
       "date": "2026-12-28",
