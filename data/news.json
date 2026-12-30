@@ -1,6 +1,25 @@
 {
-  "updated_at": "2026-12-30T06:19:45-03:00",
+  "updated_at": "2026-12-30T11:55:00-03:00",
   "items": [
+    {
+      "id": "2026-12-29-anp-aieu-metodologia-areas-interesse-exploratorio",
+      "date": "2026-12-29",
+      "region": "BR",
+      "country": "BR",
+      "operator": "ANP",
+      "category": "regulatorio",
+      "environment": "geral",
+      "relevance": 3,
+      "title_pt": "ANP aprova metodologia e delimita Áreas de Interesse Exploratório da União em nove bacias",
+      "title_en": "ANP approves methodology and maps Union Exploratory Interest Areas across nine basins",
+      "title_zh": "ANP 批准联邦勘探关注区评估方法，并在九个沉积盆地划定区域",
+      "summary_pt": "Em 21/12, a ANP aprovou a metodologia para identificar as Áreas de Interesse Exploratório da União (AIEU), com poucos dados geológicos e geofísicos, e a delimitação resultante: partes de nove bacias, seis marítimas e três terrestres. O objetivo é atrair investimento em sísmica, sobretudo em fronteira.",
+      "summary_en": "On December 21, ANP approved a methodology to identify Union Exploratory Interest Areas (AIEU), zones with scarce geological and geophysical data, and the resulting map: parts of nine basins, six offshore and three onshore. The aim is to attract investment in seismic surveys, especially in frontier areas.",
+      "summary_zh": "ANP 于 12 月 21 日批准联邦勘探关注区（AIEU）的评估与识别方法，并据此划定区域：涉及九个沉积盆地的部分区域，其中海上六个、陆上三个。这些区域地质和地球物理数据不足，此举旨在吸引地震勘探投资，尤其是前沿勘探区。",
+      "source": "ANP",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7543776592196677634/",
+      "via": "linkedin"
+    },
     {
       "id": "2026-12-29-petrobras-p82-chega-buzios",
       "date": "2026-12-29",
