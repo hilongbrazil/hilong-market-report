@@ -1,6 +1,6 @@
 {
-  "run_at": "2026-12-29T12:14:37-03:00",
-  "searches": 12,
+  "run_at": "2026-12-29T22:24:00-03:00",
+  "searches": 11,
   "new_items": 0,
   "schedule": {
     "type": "times",
@@ -12,27 +12,26 @@
   },
   "terms": [
     "Click Petróleo e Gás",
+    "Agência Petrobras",
     "eixos",
     "PetroNotícias",
-    "Agência Petrobras",
-    "Carmo Energy",
-    "PetroReconcavo",
-    "Brava Energia",
-    "Origem Energia",
-    "Mandacaru Energia",
-    "Seacrest Petróleo",
-    "PetroVictory",
-    "Alvopetro",
-    "Petroborn",
-    "Eneva",
-    "Vipetro",
+    "SLB",
+    "Baker Hughes",
+    "Weatherford",
+    "Tenaris",
+    "Confab",
+    "Expro",
+    "Apolo Tubulars",
+    "Jereh",
+    "Kerui",
+    "Inpasa",
+    "TAG",
     "Petrobras",
-    "Equinor",
-    "Perenco",
-    "PRIO",
-    "TotalEnergies",
-    "Transpetro",
-    "ANP"
+    "ANP",
+    "Vaca Muerta",
+    "YPF",
+    "Ecopetrol",
+    "Guiana"
   ],
   "queries": [
     {
@@ -51,47 +50,42 @@
       "found": 0
     },
     {
-      "q": "Site oficial: PetroNotícias (página não abriu)",
-      "ch": "site",
-      "found": 0
-    },
-    {
       "q": "Site oficial: eixos (página não abriu)",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "PetroReconcavo OR Brava Energia OR Eneva OR Origem Energia OR Alvopetro dezembro 2026",
+      "q": "Site oficial: PetroNotícias (página não abriu)",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Petrobras fato relevante 29 dezembro 2026",
+      "q": "SLB OR \"Baker Hughes\" OR Weatherford Brasil contrato dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "ANP petróleo notícia 29 de dezembro de 2026",
+      "q": "Tenaris OR Confab OR Expro OR \"Apolo Tubulars\" Brasil notícia dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "site:clickpetroleoegas.com.br petróleo dezembro 2026",
+      "q": "Jereh OR Kerui OR Inpasa OR \"TAG Transportadora Associada de Gás\" 29 dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "eixos petróleo gás notícias 29 dezembro 2026",
+      "q": "Vaca Muerta YPF Ecopetrol Guyana petróleo noticias 29 diciembre 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "PRIO OR Equinor OR TotalEnergies OR Perenco OR Transpetro Brasil 28 dezembro 2026",
+      "q": "site:clickpetroleoegas.com.br petróleo offshore 29 dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Carmo Energy OR Mandacaru OR PetroVictory OR Petroborn OR Vipetro OR Seacrest sonda poço dezembro 2026",
+      "q": "Petrobras OR ANP notícia 29 de dezembro de 2026 petróleo",
       "ch": "site",
       "found": 0
     }
