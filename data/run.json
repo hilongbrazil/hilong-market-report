@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-30T12:20:00-03:00",
+  "run_at": "2026-12-30T22:20:00-03:00",
   "searches": 9,
   "new_items": 0,
   "schedule": {
@@ -15,24 +15,22 @@
     "eixos",
     "PetroNotícias",
     "Agência Petrobras",
-    "Carmo Energy",
-    "PetroReconcavo",
-    "Brava Energia",
-    "Origem Energia",
-    "Mandacaru Energia",
-    "Seacrest Petróleo",
-    "PetroVictory",
-    "Alvopetro",
-    "Petroborn",
-    "Eneva",
-    "Vipetro",
-    "Petrobras",
-    "Equinor",
-    "Perenco",
-    "PRIO",
-    "TotalEnergies",
-    "Transpetro",
-    "ANP"
+    "SLB",
+    "Baker Hughes",
+    "Weatherford",
+    "Tenaris",
+    "Expro",
+    "Confab",
+    "Apolo Tubulars",
+    "Jereh",
+    "Kerui",
+    "Inpasa",
+    "TAG",
+    "Argentina",
+    "Vaca Muerta",
+    "YPF",
+    "Ecopetrol",
+    "Guiana"
   ],
   "queries": [
     {
@@ -61,22 +59,22 @@
       "found": 0
     },
     {
-      "q": "Carmo Energy OR PetroReconcavo OR \"Brava Energia\" OR \"Origem Energia\" dezembro 2026",
+      "q": "SLB OR \"Baker Hughes\" OR Weatherford Brasil contrato dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Mandacaru Energia OR Seacrest OR PetroVictory OR Alvopetro OR Petroborn OR Eneva OR Vipetro notícia 30 dezembro 2026",
+      "q": "Tenaris Confab OR \"Apolo Tubulars\" OR Expro Brasil notícia",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Petrobras OR Equinor OR PRIO OR TotalEnergies OR Transpetro OR Perenco Brasil petróleo 30 dezembro 2026",
+      "q": "Jereh OR Kerui OR Inpasa OR \"Transportadora Associada de Gás\" notícia 30 dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "ANP petróleo gás aprova 30 dezembro 2026",
+      "q": "Vaca Muerta YPF Ecopetrol Guyana petróleo noticias 30 diciembre 2026",
       "ch": "site",
       "found": 0
     }
