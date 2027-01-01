@@ -1,6 +1,6 @@
 {
-  "run_at": "2026-12-31T12:35:00-03:00",
-  "searches": 12,
+  "run_at": "2026-12-31T22:25:00-03:00",
+  "searches": 8,
   "new_items": 0,
   "schedule": {
     "type": "times",
@@ -15,83 +15,61 @@
     "eixos",
     "PetroNotícias",
     "Agência Petrobras",
-    "Carmo Energy",
-    "PetroReconcavo",
-    "Brava Energia",
-    "Origem Energia",
-    "Mandacaru Energia",
-    "Seacrest Petróleo",
-    "PetroVictory",
-    "Alvopetro",
-    "Petroborn",
-    "Eneva",
-    "Vipetro",
-    "Petrobras",
-    "Equinor",
-    "Perenco",
-    "PRIO",
-    "TotalEnergies",
-    "Transpetro",
-    "ANP"
+    "SLB",
+    "Baker Hughes",
+    "Weatherford",
+    "Tenaris",
+    "Confab",
+    "Apolo Tubulars",
+    "Expro",
+    "Jereh",
+    "Kerui",
+    "Inpasa",
+    "TAG",
+    "Argentina",
+    "Vaca Muerta",
+    "Colômbia",
+    "Guiana",
+    "Bolívia"
   ],
   "queries": [
     {
-      "q": "Site oficial: Click Petróleo e Gás (categoria Petróleo e Gás) (página não abriu)",
+      "q": "site:clickpetroleoegas.com.br petróleo offshore Petrobras",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Site oficial: Click Petróleo e Gás (categoria Setor Offshore) (página não abriu)",
+      "q": "eixos OR PetroNotícias petróleo gás notícia 31/12/2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Site oficial: eixos (página não abriu)",
+      "q": "Agência Petrobras comunicado 31 dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Site oficial: PetroNotícias (página não abriu)",
+      "q": "SLB OR Baker Hughes OR Weatherford Brazil contract December 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Site oficial: Agência Petrobras (lista em inglês; itens de 31/12 já registrados)",
+      "q": "Tenaris Confab Brasil OR Apolo Tubulars dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "clickpetroleoegas petróleo 31 dezembro 2026",
+      "q": "Expro OR Jereh OR Kerui oil gas news December 30 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "eixos OR petronoticias petróleo gás 31/12/2026",
+      "q": "Inpasa OR TAG Transportadora Associada de Gás notícia 31 dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Carmo Energy OR PetroReconcavo OR \"Brava Energia\" OR \"Origem Energia\" OR Alvopetro OR Eneva dezembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Mandacaru Energia OR Seacrest OR PetroVictory OR Petroborn OR Vipetro notícia 31 dezembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Petrobras OR Equinor OR PRIO OR TotalEnergies OR Transpetro OR Perenco 31 dezembro 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "ANP petróleo gás natural 31 de dezembro de 2026",
-      "ch": "site",
-      "found": 0
-    },
-    {
-      "q": "Brazil oil Petrobras news December 31 2026",
+      "q": "petróleo Vaca Muerta OR Ecopetrol OR Guyana OR YPFB noticias 31 diciembre 2026",
       "ch": "site",
       "found": 0
     }
