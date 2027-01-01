@@ -1,7 +1,7 @@
 {
-  "run_at": "2026-12-31T22:25:00-03:00",
-  "searches": 8,
-  "new_items": 0,
+  "run_at": "2027-01-01T06:45:00-03:00",
+  "searches": 66,
+  "new_items": 2,
   "schedule": {
     "type": "times",
     "times": [
@@ -11,65 +11,264 @@
     ]
   },
   "terms": [
-    "Click Petróleo e Gás",
-    "eixos",
-    "PetroNotícias",
-    "Agência Petrobras",
+    "Carmo Energy",
+    "PetroReconcavo",
+    "Brava Energia",
+    "Origem Energia",
+    "Mandacaru Energia",
+    "Seacrest Petróleo",
+    "PetroVictory",
+    "Alvopetro",
+    "Petroborn",
+    "Eneva",
+    "Vipetro",
+    "Petrobras",
+    "Equinor",
+    "Perenco",
+    "PRIO",
+    "TotalEnergies",
+    "Transpetro",
+    "ANP",
     "SLB",
     "Baker Hughes",
     "Weatherford",
     "Tenaris",
+    "Expro",
     "Confab",
     "Apolo Tubulars",
-    "Expro",
     "Jereh",
     "Kerui",
     "Inpasa",
     "TAG",
-    "Argentina",
+    "Shell",
+    "Margem Equatorial",
+    "Sondas terrestres",
     "Vaca Muerta",
-    "Colômbia",
+    "YPF",
     "Guiana",
-    "Bolívia"
+    "Suriname",
+    "Colômbia",
+    "Venezuela",
+    "Peru"
   ],
   "queries": [
     {
-      "q": "site:clickpetroleoegas.com.br petróleo offshore Petrobras",
+      "q": "Site oficial: onshore — Carmo Energy, PetroReconcavo, Brava Energia, Origem Energia, Mandacaru Energia, Seacrest Petróleo, PetroVictory, Alvopetro, Petroborn, Eneva (páginas não abriram: bloqueio de permissão na leitura automática)",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "eixos OR PetroNotícias petróleo gás notícia 31/12/2026",
+      "q": "Site oficial: offshore e ANP — Petrobras, Equinor, Perenco, PRIO, TotalEnergies, Transpetro, ANP (páginas não abriram: bloqueio de permissão na leitura automática)",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Agência Petrobras comunicado 31 dezembro 2026",
+      "q": "Site oficial: fornecedores — SLB, Baker Hughes, Weatherford, Tenaris, Expro, Jereh, Kerui, Inpasa (páginas não abriram: bloqueio de permissão na leitura automática)",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "SLB OR Baker Hughes OR Weatherford Brazil contract December 2026",
+      "q": "Site oficial: Click Petróleo e Gás (categoria Petróleo e Gás) (página não abriu)",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Tenaris Confab Brasil OR Apolo Tubulars dezembro 2026",
+      "q": "Site oficial: Click Petróleo e Gás (categoria Setor Offshore) (página não abriu)",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Expro OR Jereh OR Kerui oil gas news December 30 2026",
+      "q": "Site oficial: eixos (página principal) (página não abriu)",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Inpasa OR TAG Transportadora Associada de Gás notícia 31 dezembro 2026",
+      "q": "Site oficial: PetroNotícias (página não abriu)",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "petróleo Vaca Muerta OR Ecopetrol OR Guyana OR YPFB noticias 31 diciembre 2026",
+      "q": "Site oficial: eixos (editoria Petróleo e Gás)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Carmo Energy notícias",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "PetroReconcavo fato relevante",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Brava Energia fato relevante",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Origem Energia Mandacaru Energia notícias",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Petrobras anuncia 31 de dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "ANP petróleo notícia 31/12/2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "PRIO fato relevante",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Eneva fato relevante",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "site:clickpetroleoegas.com.br petróleo 31 dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "eixos petróleo e gás notícias hoje",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "PetroVictory Alvopetro news release December 31 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Seacrest Petroborn Vipetro petróleo",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Equinor TotalEnergies Perenco Brasil notícia dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Transpetro TAG gás notícia 30 dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "petronoticias petróleo 31 dezembro",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Petrobras plataforma produção recorde 2026 dezembro 31",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Petrobras 31 dezembro 2026 comunica",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "SLB Baker Hughes Weatherford Brazil contract",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Tenaris Confab Expro Brasil",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Jereh Kerui Apolo Tubulars Inpasa news",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "sonda terrestre workover contrato Bahia Sergipe Rio Grande do Norte onshore",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Vaca Muerta YPF 31 de diciembre 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Guyana ExxonMobil Suriname Staatsolie news December 31 2026",
+      "ch": "site",
+      "found": 1
+    },
+    {
+      "q": "Ecopetrol Petroperú PDVSA YPFB Petroecuador 31 diciembre 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Margem Equatorial Foz do Amazonas Petrobras poço dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Shell Brasil petróleo notícia dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "petróleo onshore Nordeste campo poço notícia 30 dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "\"31/12/2026\" petróleo gás Petrobras OR ANP OR PRIO OR Brava",
+      "ch": "site",
+      "found": 1
+    },
+    {
+      "q": "Vaca Muerta petróleo producción récord diciembre 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "clickpetroleoegas Petrobras sonda poço dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Petrobras YouTube OR Instagram OR X anúncio dezembro 2026 Búzios",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Colombia Ecopetrol petróleo noticia diciembre 31 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Venezuela PDVSA petróleo 31 diciembre 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Argentina petrolera anuncia inversión pozos 31 diciembre 2026 Neuquén",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "petróleo gás Brasil 1 de janeiro de 2027",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Perupetro Petroperú YPFB Petroecuador petróleo 30 31 diciembre 2026",
       "ch": "site",
       "found": 0
     }
@@ -91,7 +290,7 @@
       "name": "Brava Energia",
       "url": "https://bravaenergia.com/noticias/",
       "status": "bloqueado",
-      "found": 1
+      "found": 0
     },
     {
       "name": "Origem Energia",
@@ -145,7 +344,7 @@
       "name": "Petrobras",
       "url": "https://agencia.petrobras.com.br/mais-recentes",
       "status": "bloqueado",
-      "found": 2
+      "found": 0
     },
     {
       "name": "Equinor",
@@ -163,7 +362,7 @@
       "name": "PRIO",
       "url": "https://ri.prio3.com.br/servicos-aos-investidores/comunicados-e-fatos-relevantes/",
       "status": "bloqueado",
-      "found": 1
+      "found": 0
     },
     {
       "name": "TotalEnergies",
@@ -181,7 +380,7 @@
       "name": "ANP",
       "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados",
       "status": "bloqueado",
-      "found": 1
+      "found": 0
     },
     {
       "name": "SLB",
