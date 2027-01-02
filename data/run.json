@@ -1,6 +1,6 @@
 {
-  "run_at": "2027-01-01T12:25:00-03:00",
-  "searches": 12,
+  "run_at": "2027-01-01T22:20:00-03:00",
+  "searches": 9,
   "new_items": 0,
   "schedule": {
     "type": "times",
@@ -15,23 +15,22 @@
     "eixos",
     "PetroNotícias",
     "Agência Petrobras",
-    "Carmo Energy",
-    "PetroReconcavo",
-    "Brava Energia",
-    "Origem Energia",
-    "Mandacaru Energia",
-    "Seacrest Petróleo",
-    "PetroVictory",
-    "Alvopetro",
-    "Petroborn",
-    "Eneva",
-    "Vipetro",
-    "Petrobras",
-    "Equinor",
-    "PRIO",
-    "TotalEnergies",
-    "Transpetro",
-    "ANP"
+    "SLB",
+    "Baker Hughes",
+    "Weatherford",
+    "Tenaris",
+    "Confab",
+    "Expro",
+    "Apolo Tubulars",
+    "Jereh",
+    "Kerui",
+    "Inpasa",
+    "TAG",
+    "Argentina",
+    "Vaca Muerta",
+    "Colômbia",
+    "Ecopetrol",
+    "Guiana"
   ],
   "queries": [
     {
@@ -60,37 +59,47 @@
       "found": 0
     },
     {
-      "q": "PetroReconcavo OR \"Brava Energia\" OR \"Origem Energia\" OR Eneva OR Alvopetro janeiro 2027",
+      "q": "SLB OR \"Baker Hughes\" OR Weatherford Brazil contract January 2027",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Petrobras notícia 1 de janeiro 2027 produção plataforma",
+      "q": "Tenaris Confab OR \"Apolo Tubulars\" OR Expro Brasil notícia",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "ANP petróleo 31 dezembro 2026 aprova",
+      "q": "Jereh OR Kerui oilfield news December 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "site:clickpetroleoegas.com.br petróleo offshore Petrobras",
+      "q": "Inpasa OR \"TAG Transportadora Associada de Gás\" notícia dezembro 2026",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "eixos petróleo e gás notícias 31 dezembro 2026",
+      "q": "Vaca Muerta OR Ecopetrol OR Guyana oil news January 1 2027",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "PetroNotícias Petrobras Equinor PRIO TotalEnergies contrato dezembro 2026",
+      "q": "site:clickpetroleoegas.com.br petróleo Petrobras janeiro 2027",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "\"Carmo Energy\" OR \"Mandacaru Energia\" OR \"PetroVictory\" OR \"Seacrest\" OR \"Petroborn\" OR \"Vipetro\" OR Transpetro dezembro 2026",
+      "q": "site:eixos.com.br petróleo e gás",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "site:petronoticias.com.br petróleo",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Agência Petrobras notícia 1º de janeiro 2027",
       "ch": "site",
       "found": 0
     }
