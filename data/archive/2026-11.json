@@ -1,0 +1,40 @@
+[
+  {
+    "id": "2026-11-02-ypf-rigi-bajo-del-toro",
+    "date": "2026-11-02",
+    "region": "SA",
+    "country": "AR",
+    "operator": "YPF",
+    "category": "investimentos",
+    "environment": "onshore",
+    "relevance": 2,
+    "title_pt": "YPF pede adesão ao RIGI para Bajo del Toro, projeto de US$ 8,7 bi",
+    "title_en": "YPF applies for RIGI incentives for the US$ 8.7 bn Bajo del Toro project",
+    "summary_pt": "O projeto, no norte de Vaca Muerta, prevê 440 poços e 2.900 empregos diretos para ampliar a produção não convencional de óleo e gás.",
+    "summary_en": "The project in northern Vaca Muerta calls for 440 wells and 2,900 direct jobs to expand unconventional oil and gas output.",
+    "source": "El Destape",
+    "url": "https://www.eldestapeweb.com/economia/ypf-inversion-us-8-729-millones-vaca-muerta-rigi-2026112152350",
+    "via": "site",
+    "title_zh": "YPF 为 87 亿美元的 Bajo del Toro 项目申请 RIGI 激励",
+    "summary_zh": "该项目位于 Vaca Muerta 北部，计划钻 440 口井，创造 2,900 个直接就业岗位，以扩大非常规油气产量。"
+  },
+  {
+    "id": "2026-11-02-petroecuador-adnoc-sacha",
+    "date": "2026-11-02",
+    "region": "SA",
+    "country": "EC",
+    "operator": "Petroecuador",
+    "category": "contratos",
+    "environment": "onshore",
+    "relevance": 2,
+    "title_pt": "Petroecuador e ADNOC assinam memorando sobre venda direta de petróleo e o campo Sacha",
+    "title_en": "Petroecuador and ADNOC sign MoU on direct crude sales and the Sacha field",
+    "summary_pt": "Assinado na ADIPEC 2026, o acordo prevê a venda direta de petróleo equatoriano e um contrato, ainda em negociação, para otimizar a operação e elevar a produção do Bloco 60 Sacha, com reservas 3P acima de 600 milhões de barris. A Petroecuador segue como operadora; valores e prazos não foram definidos.",
+    "summary_en": "Signed at ADIPEC 2026, the framework provides for direct sales of Ecuadorian crude and a contract, still under negotiation, to optimise operations and raise output at Block 60 Sacha, where 3P reserves exceed 600 million barrels. Petroecuador remains operator; amounts and terms are not yet set.",
+    "source": "Primicias",
+    "url": "https://www.primicias.ec/economia/ecuador-emiratos-arabes-acuerdo-inversion-sacha-petroleo-136257/",
+    "via": "site",
+    "title_zh": "Petroecuador 与 ADNOC 签署原油直销和 Sacha 油田谅解备忘录",
+    "summary_zh": "该框架在 ADIPEC 2026 期间签署，规定直接销售厄瓜多尔原油，并就优化 60 号区块 Sacha 油田作业、提高产量签订合同（仍在谈判中），该区块 3P 储量超过 6 亿桶。Petroecuador 仍为作业者；金额和条款尚未确定。"
+  }
+]

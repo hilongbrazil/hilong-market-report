@@ -1,7 +1,7 @@
 {
-  "run_at": "2027-01-01T22:20:00-03:00",
-  "searches": 9,
-  "new_items": 0,
+  "run_at": "2027-01-02T06:20:03-03:00",
+  "searches": 58,
+  "new_items": 3,
   "schedule": {
     "type": "times",
     "times": [
@@ -11,96 +11,335 @@
     ]
   },
   "terms": [
-    "Click Petróleo e Gás",
-    "eixos",
-    "PetroNotícias",
-    "Agência Petrobras",
+    "Carmo Energy",
+    "PetroReconcavo",
+    "Brava Energia",
+    "Origem Energia",
+    "Mandacaru Energia",
+    "Seacrest Petróleo",
+    "PetroVictory",
+    "Alvopetro",
+    "Petroborn",
+    "Eneva",
+    "Vipetro",
+    "Petrobras",
+    "Equinor",
+    "Perenco",
+    "PRIO",
+    "TotalEnergies",
+    "Transpetro",
+    "ANP",
     "SLB",
     "Baker Hughes",
     "Weatherford",
     "Tenaris",
-    "Confab",
     "Expro",
+    "Confab",
     "Apolo Tubulars",
     "Jereh",
     "Kerui",
     "Inpasa",
     "TAG",
+    "Click Petróleo e Gás",
+    "eixos",
+    "Sondas terrestres",
     "Argentina",
     "Vaca Muerta",
+    "Guiana",
     "Colômbia",
-    "Ecopetrol",
-    "Guiana"
+    "Equador",
+    "Venezuela",
+    "Brent"
   ],
   "queries": [
     {
-      "q": "Site oficial: Click Petróleo e Gás (categoria Petróleo e Gás) (página não abriu: bloqueio de permissão na leitura automática)",
+      "q": "Site oficial: Carmo Energy",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Site oficial: Click Petróleo e Gás (categoria Setor Offshore) (página não abriu: bloqueio de permissão na leitura automática)",
+      "q": "Site oficial: PetroReconcavo",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Site oficial: eixos (página não abriu: bloqueio de permissão na leitura automática)",
+      "q": "Site oficial: Brava Energia",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Site oficial: PetroNotícias (página não abriu: bloqueio de permissão na leitura automática)",
+      "q": "Site oficial: Origem Energia",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Site oficial: Agência Petrobras (página não abriu: bloqueio de permissão na leitura automática)",
+      "q": "Site oficial: Mandacaru Energia",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "SLB OR \"Baker Hughes\" OR Weatherford Brazil contract January 2027",
+      "q": "Site oficial: Seacrest Petróleo",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Tenaris Confab OR \"Apolo Tubulars\" OR Expro Brasil notícia",
+      "q": "Site oficial: PetroVictory",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Jereh OR Kerui oilfield news December 2026",
+      "q": "Site oficial: Alvopetro",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Inpasa OR \"TAG Transportadora Associada de Gás\" notícia dezembro 2026",
+      "q": "Site oficial: Petroborn",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Vaca Muerta OR Ecopetrol OR Guyana oil news January 1 2027",
+      "q": "Site oficial: Eneva",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "site:clickpetroleoegas.com.br petróleo Petrobras janeiro 2027",
+      "q": "Site oficial: Petrobras",
+      "ch": "site",
+      "found": 1
+    },
+    {
+      "q": "Site oficial: Equinor",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "site:eixos.com.br petróleo e gás",
+      "q": "Site oficial: Perenco",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "site:petronoticias.com.br petróleo",
+      "q": "Site oficial: PRIO",
       "ch": "site",
       "found": 0
     },
     {
-      "q": "Agência Petrobras notícia 1º de janeiro 2027",
+      "q": "Site oficial: TotalEnergies",
       "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Transpetro",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: ANP",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: SLB",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Baker Hughes",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Weatherford",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Tenaris",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Expro",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Jereh",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Kerui",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Inpasa",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Click Petróleo e Gás (categoria Petróleo e Gás)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Click Petróleo e Gás (categoria Setor Offshore)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: Agência Petrobras (mais recentes)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Site oficial: eixos (onshore, pré-sal, Carmo Energy)",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Carmo Energy notícias janeiro 2027",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "PetroReconcavo fato relevante comunicado ao mercado",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Brava Energia fato relevante",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Origem Energia Alagoas gás notícia",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Mandacaru Energia OR Seacrest Petróleo OR PetroVictory OR Alvopetro notícia",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Petroborn Vipetro petróleo",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Eneva fato relevante comunicado",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Petrobras notícias 1 janeiro 2027",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Petrobras janeiro 2027 produção plataforma",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Petrobras anuncia 31 de dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Equinor Brasil Perenco TotalEnergies Transpetro notícia dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "PRIO fato relevante comunicado",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "ANP petróleo gás anuncia 2027",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "AAAS Sergipe-Alagoas Jacuípe 29 blocos MME MMA portaria",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "petróleo gás notícia \"2 de janeiro de 2027\"",
+      "ch": "site",
+      "found": 1
+    },
+    {
+      "q": "SLB Baker Hughes Weatherford Tenaris Expro Brazil contract",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Tenaris Confab OR Apolo Tubulars OR Jereh OR Kerui Brasil notícia",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "TAG Transportadora Associada de Gás OR Shell Brasil OR Seacrest notícia",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "sonda terrestre workover Bahia Sergipe Rio Grande do Norte contrato 2027",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "clickpetroleoegas petróleo offshore sonda janeiro 2027",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Click Petróleo e Gás Petrobras pré-sal notícia hoje",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "petronoticias petróleo notícias 31 dezembro 2026",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Brent 2026 alta anual 48% petróleo fecha ano",
+      "ch": "site",
+      "found": 1
+    },
+    {
+      "q": "Vaca Muerta YPF enero 2027",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Vaca Muerta petróleo noticias 1 enero 2027 récord producción",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Guyana oil ExxonMobil January 2027",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Ecopetrol Petroecuador YPFB PDVSA petróleo 1 de enero 2027",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "Ecopetrol PDVSA Staatsolie petróleo noticia 2 enero 2027",
+      "ch": "site",
+      "found": 0
+    },
+    {
+      "q": "YouTube Petrobras PRIO Brava vídeo dezembro 2026 produção",
+      "ch": "youtube",
       "found": 0
     }
   ],
@@ -173,9 +412,9 @@
     },
     {
       "name": "Petrobras",
-      "url": "https://agencia.petrobras.com.br/mais-recentes",
-      "status": "bloqueado",
-      "found": 0
+      "url": "https://agencia.petrobras.com.br/en/listar-editoria?delta=20",
+      "status": "ok",
+      "found": 1
     },
     {
       "name": "Equinor",
